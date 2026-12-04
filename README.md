@@ -8,7 +8,7 @@ Aetheria é a identidade pública das pesquisas independentes publicadas na cont
 
 ## O que é
 
-Uma página de síntese, em português, que separa evidências, experimentos, modelos e hipóteses sobre a transferência de vida entre Marte e a Terra, com limites e referências científicas.
+Uma página de síntese, em português, que separa evidências, experimentos, modelos e hipóteses sobre a transferência de vida entre Marte e a Terra. O histórico de pesquisa também acompanha a possível origem da vida em Marte, biossinais, preservação e o que as missões conseguem detectar, sempre com limites e referências científicas.
 
 ## O que não afirma
 
@@ -34,6 +34,13 @@ A página distingue quatro tipos de afirmação:
 - **Transporte:** tempos de trânsito são uma distribuição, não um valor único. A sobrevivência ao choque e à radiação depende de espécie, matriz, regime de pressão e método. Burchell et al. (2004) mediram recuperação após impactos simulados com projéteis cerâmicos porosos contra ágar ou gelo — não observaram ejeção planetária natural. As pressões são estimadas por modelo e a carga inicial pode ter incerteza de até um fator 10.
 - **N_arr:** número esperado de chegadas viáveis, não probabilidade de colonização. Chegada e estabelecimento são etapas distintas. N_arr > 1 é um limiar de trabalho, não prova de ocorrência.
 - **Teste de Marte:** semelhança bioquímica, sozinha, não demonstra ancestralidade comum, e diferença, sozinha, não prova origens independentes. Convergência, divergência, trocas entre planetas e contaminação precisam ser consideradas.
+- **Origem da vida em Marte:** fontes hidrotermais e ciclos úmido-seco são cenários de química prebiótica, não relatos de abiogênese observada. Experimentos com vesículas modelam alguns obstáculos, mas não produziram vida.
+- **Biossinais:** os achados de Jezero e Gale incluem sinais orgânicos e associações mineral-orgânicas de interesse, ainda sem confirmação biológica. Contexto geológico e explicações abióticas continuam decisivos.
+- **Chance de observação:** não há dados para uma porcentagem total confiável. A probabilidade depende de vida ter surgido, seus sinais terem sido preservados, o rover amostrar o local certo e os instrumentos distinguirem o sinal de alternativas não biológicas.
+
+## Pesquisa ativa
+
+A atualização de 4 de dezembro de 2026 amplia o histórico para origem da vida, biossinais detectáveis, preservação e missões atuais ou planejadas. Ela não altera a conclusão central sobre litopanspermia: o transporte de rochas é observado, a transferência de vida não. [Leia o registro datado e suas fontes](docs/research/2026-12-04-origem-e-biossinais.md).
 
 ## Estrutura do repositório
 
@@ -41,10 +48,13 @@ A página distingue quatro tipos de afirmação:
 .
 ├── README.md          # este arquivo: o que é, o que não afirma, como ler
 └── docs/
-    └── index.html      # página pública (GitHub Pages)
+    ├── index.html      # página pública (GitHub Pages)
+    └── research/
+        └── 2026-12-04-origem-e-biossinais.md  # atualização de pesquisa com fontes
 ```
 
 - `docs/index.html` é a página publicada. É um arquivo único, sem dependências de build.
+- `docs/research/` preserva atualizações datadas sem substituir a síntese anterior.
 - Não há dados privados neste repositório.
 
 ## Fontes principais
