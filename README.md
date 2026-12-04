@@ -4,45 +4,45 @@
 
 **Repositório:** https://github.com/aetheria-by/aetheria-litopanspermia-marte-terra
 
-Aetheria é a identidade pública das pesquisas independentes publicadas na conta neutra `pesquisas-independentes`. Este repositório apresenta o que a ciência sabe — e o que ainda não sabe — sobre a hipótese de litopanspermia entre Marte e a Terra: rochas marcianas chegaram à Terra, mas a transferência de vida ainda não foi demonstrada.
+Aetheria é a identidade pública das pesquisas independentes publicadas na conta neutra `pesquisas-independentes`. O que a ciência sabe, e o que ainda não sabe, sobre a hipótese de litopanspermia entre Marte e a Terra reúne este repositório. À Terra chegaram rochas marcianas; a transferência de vida não se demonstrou.
 
-## O que é
+## Escopo
 
-Uma página de síntese, em português, que separa evidências, experimentos, modelos e hipóteses sobre a transferência de vida entre Marte e a Terra. O histórico de pesquisa também acompanha a possível origem da vida em Marte, biossinais, preservação e o que as missões conseguem detectar, sempre com limites e referências científicas.
+Evidências, experimentos, modelos e hipóteses separa esta página de síntese, em português, sobre a transferência de vida entre Marte e a Terra. O histórico de pesquisa acompanha também a possível origem da vida em Marte, os biossinais, sua preservação e o que as missões conseguem detectar, sempre com limites e referências científicas.
 
-## O que não afirma
+## O que não afirmamos
 
-- Não afirma que vida marciana foi transferida para a Terra.
-- Não afirma que a panspermia ocorreu.
-- Não apresenta saída de modelo como dado observado.
-- Não usa uma curva universal de sobrevivência ao choque.
+- Não afirmamos que vida marciana tenha sido transferida para a Terra.
+- Não afirmamos que a panspermia ocorreu.
+- Não tratamos a saída de um modelo como dado observado.
+- Não usamos uma curva universal de sobrevivência ao choque.
 
 ## Como ler
 
 A página distingue quatro tipos de afirmação:
 
 - **Evidências:** o que foi observado e medido, com fonte primária.
-- **Experimentos:** o que foi testado em laboratório ou em órbita, nas condições testadas, com limites explícitos.
-- **Modelos:** o que foi calculado a partir de hipóteses declaradas, com intervalos e sensibilidade — não é medição.
-- **Hipóteses:** o que ainda está aberto, com o teste que poderia enfraquecê-lo ou fortalecê-lo.
+- **Experimentos:** o que foi testado em laboratório ou em órbita, nas condições testadas e com limites explícitos.
+- **Modelos:** o que foi calculado a partir de hipóteses declaradas, com intervalos e sensibilidade; não é uma medição.
+- **Hipóteses:** o que permanece em aberto, acompanhado do teste que poderia enfraquecê-lo ou fortalecê-lo.
 
 ## Principais conclusões, com calibração
 
 - **Entrega de tijolos, observada:** aminoácidos, nucleobases, ribose e outros compostos foram encontrados em meteoritos e em amostras pristinas de Ryugu e Bennu, com evidência isotópica e racêmica de origem extraterrestre e abiótica.
-- **Entrega de vida, não demonstrada:** nenhum nucleosídeo, nucleotídeo, oligonucleotídeo ou membrana montada foi relatado nesses inventários, e nenhum estudo citado demonstra que a panspermia realmente ocorreu.
-- **Gargalo do nucleosídeo:** Powner et al. (2009) demonstraram em laboratório uma rota para ribonucleotídeos pirimidínicos ativados, sem montar ribose e base separadamente. É plausibilidade química, não prova de ocorrência na Terra primitiva, não faz purinas e não produz RNA autorreplicante ou vida.
-- **Transporte:** tempos de trânsito são uma distribuição, não um valor único. A sobrevivência ao choque e à radiação depende de espécie, matriz, regime de pressão e método. Burchell et al. (2004) mediram recuperação após impactos simulados com projéteis cerâmicos porosos contra ágar ou gelo — não observaram ejeção planetária natural. As pressões são estimadas por modelo e a carga inicial pode ter incerteza de até um fator 10.
+- **Entrega de vida, não demonstrada:** nenhum nucleosídeo, nucleotídeo, oligonucleotídeo ou membrana montada foi relatado nesses inventários; nenhum estudo citado demonstra que a panspermia realmente ocorreu.
+- **Gargalo do nucleosídeo:** Powner et al. (2009) demonstraram em laboratório uma rota para ribonucleotídeos pirimidínicos ativados, sem montar ribose e base separadamente. Isso estabelece plausibilidade química, não prova de ocorrência na Terra primitiva; não faz purinas nem produz RNA autorreplicante ou vida.
+- **Transporte:** os tempos de trânsito formam uma distribuição, não um valor único. A sobrevivência ao choque e à radiação depende da espécie, da matriz, do regime de pressão e do método. Burchell et al. (2004) mediram recuperação após impactos simulados com projéteis cerâmicos porosos contra ágar ou gelo; não observaram ejeção planetária natural. As pressões são estimadas por modelo, e a carga inicial pode ter incerteza de até um fator 10.
 - **N_arr:** número esperado de chegadas viáveis, não probabilidade de colonização. Chegada e estabelecimento são etapas distintas. N_arr > 1 é um limiar de trabalho, não prova de ocorrência.
-- **Teste de Marte:** semelhança bioquímica, sozinha, não demonstra ancestralidade comum, e diferença, sozinha, não prova origens independentes. Convergência, divergência, trocas entre planetas e contaminação precisam ser consideradas.
+- **Teste de Marte:** semelhança bioquímica, por si só, não demonstra ancestralidade comum; diferença, por si só, não prova origens independentes. É preciso considerar convergência, divergência, trocas entre planetas e contaminação.
 - **Origem da vida em Marte:** fontes hidrotermais e ciclos úmido-seco são cenários de química prebiótica, não relatos de abiogênese observada. Experimentos com vesículas modelam alguns obstáculos, mas não produziram vida.
-- **Biossinais:** os achados de Jezero e Gale incluem sinais orgânicos e associações mineral-orgânicas de interesse, ainda sem confirmação biológica. Contexto geológico e explicações abióticas continuam decisivos.
-- **Chance de observação:** não há dados para uma porcentagem total confiável. A probabilidade depende de vida ter surgido, seus sinais terem sido preservados, o rover amostrar o local certo e os instrumentos distinguirem o sinal de alternativas não biológicas.
+- **Biossinais:** os achados de Jezero e Gale incluem sinais orgânicos e associações mineral-orgânicas de interesse, ainda sem confirmação biológica. O contexto geológico e as explicações abióticas continuam decisivos.
+- **Chance de observação:** não há dados que permitam estabelecer uma porcentagem total confiável. A probabilidade depende de a vida ter surgido, de seus sinais terem sido preservados, de o rover amostrar o local certo e de os instrumentos distinguirem o sinal de alternativas não biológicas.
 
 ## Pesquisa ativa
 
-A atualização de 4 de dezembro de 2026 amplia o histórico para origem da vida, biossinais detectáveis, preservação e missões atuais ou planejadas. Ela não altera a conclusão central sobre litopanspermia: o transporte de rochas é observado, a transferência de vida não. [Leia o registro datado e suas fontes](docs/research/2026-12-04-origem-e-biossinais.md).
+Origem da vida, biossinais detectáveis, preservação e missões atuais ou planejadas acrescenta ao histórico a atualização de 4 de dezembro de 2026. A conclusão central sobre litopanspermia permanece: observa-se o transporte de rochas; a transferência de vida, não. [Leia o registro datado e suas fontes](docs/research/2026-12-04-origem-e-biossinais.md).
 
-O estudo detalhado de Bright Angel agora tem uma [página pública](https://aetheria-by.github.io/aetheria-litopanspermia-marte-terra/origem-da-vida-e-biossinais-em-marte/) e uma [pasta própria no repositório](docs/origem-da-vida-e-biossinais-em-marte/), separadas da página de litopanspermia Marte–Terra. A adição reúne medições do rover, análises de 2026, hipóteses concorrentes e limites, sem substituir o registro geral já publicado.
+O estudo detalhado de Bright Angel agora conta com uma [página pública](https://aetheria-by.github.io/aetheria-litopanspermia-marte-terra/origem-da-vida-e-biossinais-em-marte/) e uma [pasta própria no repositório](docs/origem-da-vida-e-biossinais-em-marte/), distintas da página sobre litopanspermia Marte–Terra. A adição reúne medições do rover, análises de 2026, hipóteses concorrentes e limites; não substitui o registro geral já publicado.
 
 ## Estrutura do repositório
 
@@ -61,7 +61,7 @@ O estudo detalhado de Bright Angel agora tem uma [página pública](https://aeth
 
 - `docs/index.html` continua sendo a página de litopanspermia, em um arquivo sem dependências de build.
 - `docs/origem-da-vida-e-biossinais-em-marte/` contém uma área pública independente, também estática, sobre origem da vida e biossinais em Marte.
-- `docs/research/` preserva a síntese geral e atualizações datadas sem substituir o histórico.
+- `docs/research/` preserva a síntese geral e as atualizações datadas, sem substituir o histórico.
 - Não há dados privados neste repositório.
 
 ## Fontes principais
@@ -83,11 +83,11 @@ O estudo detalhado de Bright Angel agora tem uma [página pública](https://aeth
 - Turyshev (2026). Natural Lithopanspermia to Earth, v3, pré-publicação. https://arxiv.org/html/2604.03916 — modelo semianalítico, não medição. Transporte de vida é distinto da origem inicial da vida.
 - National Academies (2026). *A Science Strategy for the Human Exploration of Mars*, Appendix G. https://www.nationalacademies.org/read/28594/chapter/16
 
-A lista completa, com o nível de verificação de cada fonte, está na seção de referências da página pública.
+A lista completa, acompanhada do nível de verificação de cada fonte, está na seção de referências da página pública.
 
 ## Correções
 
-Correções são bem-vindas com fonte primária. Ao propor uma correção, indique o trecho, a fonte e o que muda na conclusão — sem generalizar um resultado para condições que o estudo não testou.
+Correções com fonte primária são bem-vindas. Ao propor uma, indique o trecho, a fonte e o que muda na conclusão; evite generalizar um resultado para condições que o estudo não testou.
 
 ## Aetheria
 
