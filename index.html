@@ -1,0 +1,331 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="description" content="O que as pesquisas mostram sobre litopanspermia entre Marte e a Terra: meteoritos, experimentos de laboratório, modelos e hipóteses, com limites e referências científicas.">
+  <meta name="theme-color" content="#f4f1e8">
+  <meta property="og:type" content="article">
+  <meta property="og:title" content="Litopanspermia Marte–Terra: o que a ciência sabe">
+  <meta property="og:description" content="Rochas marcianas chegaram à Terra. A transferência de vida, porém, ainda não foi demonstrada.">
+  <title>Litopanspermia Marte–Terra: o que a ciência sabe</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #f4f1e8;
+      --paper-2: #ebe6d9;
+      --ink: #182d35;
+      --muted: #50636a;
+      --line: #d4cec0;
+      --rust: #a94d32;
+      --rust-light: #ead4c8;
+      --teal: #2d6b69;
+      --teal-light: #d8e5de;
+      --gold: #d2a44c;
+      --white: #fffdf8;
+      --serif: Georgia, "Times New Roman", serif;
+      --sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+    }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: var(--sans);
+      line-height: 1.62;
+      text-rendering: optimizeLegibility;
+    }
+    a { color: #245b59; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+    a:hover { color: var(--rust); }
+    a:focus-visible, button:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+    .skip { position: absolute; left: -9999px; top: 0; background: var(--white); padding: .7rem 1rem; z-index: 10; }
+    .skip:focus { left: 1rem; top: 1rem; }
+    .site-header { border-bottom: 1px solid var(--line); }
+    .header-inner, main, .footer-inner { width: min(1120px, calc(100% - 40px)); margin: 0 auto; }
+    .header-inner { min-height: 68px; display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+    .wordmark { color: var(--ink); text-decoration: none; font-size: .79rem; font-weight: 750; letter-spacing: .12em; text-transform: uppercase; }
+    nav { display: flex; gap: 18px; flex-wrap: wrap; justify-content: flex-end; }
+    nav a { color: var(--muted); text-decoration: none; font-size: .82rem; }
+    nav a:hover { color: var(--rust); }
+    main { padding-bottom: 72px; }
+    .hero { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(300px, .9fr); gap: 48px; align-items: center; padding: 72px 0 58px; }
+    .eyebrow { margin: 0 0 14px; color: var(--rust); font-size: .76rem; font-weight: 800; letter-spacing: .15em; text-transform: uppercase; }
+    h1, h2, h3, p { margin-top: 0; }
+    h1 { max-width: 690px; margin-bottom: 20px; font-family: var(--serif); font-size: clamp(2.6rem, 6.1vw, 5.1rem); font-weight: 500; line-height: .99; letter-spacing: -.045em; }
+    .dek { max-width: 650px; margin-bottom: 26px; color: #364c54; font-size: clamp(1.08rem, 2vw, 1.3rem); line-height: 1.5; }
+    .hero-note { max-width: 600px; margin: 0; color: var(--muted); font-size: .91rem; }
+    .hero-note strong { color: var(--ink); }
+    .diagram { margin: 0; padding: 22px; background: #e7e4d9; border: 1px solid #d7d2c5; border-radius: 18px; }
+    .diagram svg { display: block; width: 100%; height: auto; }
+    .diagram figcaption { margin: 10px 4px 0; color: var(--muted); font-size: .76rem; }
+    .status { display: grid; grid-template-columns: 1fr 1fr; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); margin: 0 0 76px; }
+    .status-item { padding: 20px 24px 20px 0; }
+    .status-item + .status-item { border-left: 1px solid var(--line); padding-left: 24px; }
+    .status-label { display: block; color: var(--muted); font-size: .73rem; font-weight: 750; letter-spacing: .11em; text-transform: uppercase; }
+    .status-value { display: block; margin-top: 4px; font-family: var(--serif); font-size: 1.52rem; line-height: 1.2; }
+    .status-item:first-child .status-value { color: var(--teal); }
+    .status-item:last-child .status-value { color: var(--rust); }
+    section { scroll-margin-top: 22px; }
+    .section-head { max-width: 760px; margin-bottom: 28px; }
+    .section-kicker { margin-bottom: 8px; color: var(--rust); font-size: .74rem; font-weight: 800; letter-spacing: .13em; text-transform: uppercase; }
+    h2 { margin-bottom: 12px; font-family: var(--serif); font-size: clamp(2rem, 4vw, 3rem); font-weight: 500; line-height: 1.08; letter-spacing: -.025em; }
+    h3 { margin-bottom: 8px; font-family: var(--serif); font-size: 1.35rem; font-weight: 600; line-height: 1.25; }
+    .section-intro { color: var(--muted); font-size: 1.02rem; }
+    .evidence-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 14px; margin: 0 0 76px; }
+    .evidence-card { padding: 24px; background: var(--white); border: 1px solid var(--line); border-radius: 14px; }
+    .evidence-card p:last-child { margin-bottom: 0; }
+    .tag { display: inline-block; margin-bottom: 13px; padding: 4px 9px; border-radius: 999px; background: var(--teal-light); color: #245653; font-size: .7rem; font-weight: 800; letter-spacing: .07em; text-transform: uppercase; }
+    .tag.model { background: #eee2c9; color: #72521e; }
+    .tag.hypothesis { background: var(--rust-light); color: #853d2a; }
+    .evidence-card p { color: #3e535b; font-size: .93rem; }
+    .pressure-section { margin: 0 0 76px; padding: 36px; background: #e9e4d8; border-radius: 18px; }
+    .pressure-section .section-head { margin-bottom: 22px; }
+    .table-wrap { width: 100%; overflow-x: auto; border: 1px solid #cec7b8; border-radius: 10px; background: var(--white); }
+    table { width: 100%; border-collapse: collapse; min-width: 650px; }
+    th, td { padding: 13px 15px; border-bottom: 1px solid #e3ded3; text-align: left; vertical-align: top; font-size: .88rem; }
+    th { background: #f8f6ef; color: var(--muted); font-size: .72rem; letter-spacing: .07em; text-transform: uppercase; }
+    tr:last-child td { border-bottom: 0; }
+    td:first-child { width: 19%; font-weight: 750; white-space: nowrap; }
+    td:nth-child(2) { width: 25%; font-weight: 700; }
+    .table-note { margin: 10px 2px 0; color: var(--muted); font-size: .76rem; }
+    .caveat-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; margin-top: 20px; }
+    .caveat { padding: 17px 18px; background: rgba(255,253,248,.76); border-left: 3px solid var(--rust); border-radius: 0 8px 8px 0; font-size: .88rem; }
+    .caveat strong { color: var(--ink); }
+    .sequence { margin: 0 0 76px; }
+    .steps { display: grid; grid-template-columns: repeat(5, 1fr); gap: 0; border-top: 1px solid var(--line); }
+    .step { position: relative; padding: 20px 18px 0 0; }
+    .step:not(:last-child)::after { content: ""; position: absolute; top: -5px; right: 15px; width: 9px; height: 9px; border-radius: 50%; background: var(--rust); }
+    .step-number { display: block; color: var(--rust); font-family: var(--serif); font-size: 1.25rem; }
+    .step h3 { margin: 7px 0; font-family: var(--sans); font-size: .92rem; font-weight: 750; }
+    .step p { margin: 0; color: var(--muted); font-size: .82rem; }
+    .callout { margin: 0 0 76px; padding: 27px 30px; background: var(--teal-light); border-radius: 14px; }
+    .callout h2 { font-size: 1.7rem; }
+    .callout p { max-width: 860px; margin-bottom: 0; color: #28484b; }
+    .sources { padding-top: 38px; border-top: 1px solid var(--line); }
+    .source-list { display: grid; grid-template-columns: 1fr 1fr; gap: 0 32px; padding: 0; list-style: none; counter-reset: sources; }
+    .source-list li { counter-increment: sources; position: relative; min-height: 74px; padding: 14px 0 14px 42px; border-top: 1px solid var(--line); color: var(--muted); font-size: .84rem; }
+    .source-list li::before { content: "[" counter(sources) "]"; position: absolute; top: 14px; left: 0; color: var(--rust); font-weight: 800; }
+    .source-list a { font-weight: 700; }
+    .source-status { display: block; margin-top: 3px; color: #69797d; font-size: .75rem; }
+    .site-footer { background: var(--ink); color: #e9e8df; }
+    .footer-inner { display: flex; justify-content: space-between; gap: 18px; padding: 22px 0; font-size: .77rem; }
+    .footer-inner p { margin: 0; }
+    sup a { font-size: .74em; font-weight: 800; text-decoration: none; }
+    @media (max-width: 760px) {
+      .header-inner, main, .footer-inner { width: min(100% - 32px, 620px); }
+      .header-inner { align-items: flex-start; flex-direction: column; justify-content: center; gap: 8px; padding: 13px 0; }
+      nav { justify-content: flex-start; gap: 13px; }
+      nav a { font-size: .76rem; }
+      .hero { grid-template-columns: 1fr; gap: 25px; padding: 49px 0 36px; }
+      h1 { font-size: clamp(2.8rem, 13vw, 4.4rem); }
+      .diagram { max-width: 520px; }
+      .status { margin-bottom: 58px; }
+      .status-item { padding: 15px 12px 15px 0; }
+      .status-item + .status-item { padding-left: 14px; }
+      .status-value { font-size: 1.18rem; }
+      .evidence-grid, .caveat-grid { grid-template-columns: 1fr; }
+      .evidence-grid, .sequence, .callout, .pressure-section { margin-bottom: 58px; }
+      .pressure-section { padding: 24px 17px; }
+      .steps { grid-template-columns: 1fr; border-top: 0; border-left: 1px solid var(--line); margin-left: 6px; }
+      .step { padding: 0 0 21px 22px; }
+      .step:not(:last-child)::after { top: 3px; right: auto; left: -5px; }
+      .step:last-child { padding-bottom: 0; }
+      .step-number { font-size: 1.05rem; }
+      .source-list { grid-template-columns: 1fr; }
+      .footer-inner { flex-direction: column; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+  </style>
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Litopanspermia Marte–Terra: o que a ciência sabe",
+    "inLanguage": "pt-BR",
+    "description": "Pesquisa sobre a hipótese de transferência de vida entre Marte e a Terra, separando fatos observados, experimentos, modelos, inferências e hipóteses.",
+    "about": {"@type": "Thing", "name": "Litopanspermia Marte–Terra"}
+  }
+  </script>
+</head>
+<body>
+  <a class="skip" href="#conteudo">Pular para o conteúdo</a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="wordmark" href="#topo">Caderno de astrobiologia</a>
+      <nav aria-label="Navegação principal">
+        <a href="#evidencias">Evidências</a>
+        <a href="#pressao">O experimento</a>
+        <a href="#etapas">O que falta</a>
+        <a href="#referencias">Referências</a>
+      </nav>
+    </div>
+  </header>
+  <main id="conteudo">
+    <section class="hero" id="topo" aria-labelledby="titulo">
+      <div>
+        <p class="eyebrow">Litopanspermia · Marte → Terra</p>
+        <h1 id="titulo">Rochas viajaram. Vida?</h1>
+        <p class="dek">Meteoritos de Marte chegaram à Terra. Alguns microrganismos também sobreviveram a condições simuladas em laboratório. Mas nenhuma pesquisa demonstrou que vida marciana tenha feito a viagem e colonizado nosso planeta.</p>
+        <p class="hero-note"><strong>Litopanspermia</strong> é a hipótese de microrganismos viajarem protegidos dentro de rochas entre corpos celestes. O transporte de rochas é fato; a transferência de vida continua sendo hipótese. [<sup><a href="#ref-1">1</a></sup>]</p>
+      </div>
+      <figure class="diagram">
+        <svg viewBox="0 0 520 260" role="img" aria-labelledby="svg-title svg-desc">
+          <title id="svg-title">Esquema da hipótese de transferência de rocha entre Marte e a Terra</title>
+          <desc id="svg-desc">Marte à esquerda, uma trajetória curva de um fragmento rochoso e a Terra à direita. O desenho representa uma hipótese e não está em escala.</desc>
+          <defs>
+            <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="4" orient="auto">
+              <path d="M0,0 L8,4 L0,8 Z" fill="#a94d32" />
+            </marker>
+            <radialGradient id="mars" cx="35%" cy="30%"><stop offset="0" stop-color="#d98a61"/><stop offset="1" stop-color="#9d452f"/></radialGradient>
+            <radialGradient id="earth" cx="30%" cy="28%"><stop offset="0" stop-color="#9bc1b4"/><stop offset="1" stop-color="#356e72"/></radialGradient>
+          </defs>
+          <path d="M111 148 C195 27 326 29 407 128" fill="none" stroke="#a94d32" stroke-width="2.5" stroke-dasharray="5 8" marker-end="url(#arrow)"/>
+          <circle cx="112" cy="157" r="49" fill="url(#mars)"/>
+          <path d="M83 149c8-9 18-9 24-2s15 8 20 1 12-4 18 1" fill="none" stroke="#7e392c" stroke-width="5" opacity=".55"/>
+          <circle cx="409" cy="157" r="56" fill="url(#earth)"/>
+          <path d="M382 119c10 3 12 11 7 19-3 5 3 10 12 8 8-2 9 4 5 10-4 6-2 13-10 15-8 2-10 9-17 8-7-1-12-9-8-16 4-6-2-13-1-19 2-11-1-20 12-25zm41 37c6-4 14-1 18 5 3 6 0 13-7 14-6 1-11-3-14-8-3-5-2-9 3-11z" fill="#d8e5de" opacity=".94"/>
+          <path d="M244 111l10-5 8 5-4 8-10 1z" fill="#8d7960" stroke="#f4f1e8" stroke-width="2"/>
+          <text x="112" y="230" text-anchor="middle" fill="#182d35" font-family="system-ui,sans-serif" font-size="14" font-weight="700">Marte</text>
+          <text x="409" y="230" text-anchor="middle" fill="#182d35" font-family="system-ui,sans-serif" font-size="14" font-weight="700">Terra</text>
+          <text x="260" y="91" text-anchor="middle" fill="#50636a" font-family="system-ui,sans-serif" font-size="12">fragmento rochoso</text>
+        </svg>
+        <figcaption>Esquema da hipótese, não está em escala. A viagem de microrganismos não foi observada.</figcaption>
+      </figure>
+    </section>
+
+    <div class="status" aria-label="Resumo do estado da evidência">
+      <div class="status-item">
+        <span class="status-label">Rocha Marte–Terra</span>
+        <span class="status-value">Confirmada por meteoritos</span>
+      </div>
+      <div class="status-item">
+        <span class="status-label">Vida transferida</span>
+        <span class="status-value">Não demonstrada</span>
+      </div>
+    </div>
+
+    <section id="evidencias" aria-labelledby="evidencias-titulo">
+      <div class="section-head">
+        <p class="section-kicker">Cinco níveis de afirmação</p>
+        <h2 id="evidencias-titulo">O que sabemos, e o que ainda supomos</h2>
+        <p class="section-intro">A palavra “evidência” pode se referir a coisas diferentes. Separá-las evita transformar um teste de laboratório ou um cálculo em prova de uma viagem biológica real.</p>
+      </div>
+      <div class="evidence-grid">
+        <article class="evidence-card">
+          <span class="tag">Fato observado</span>
+          <h3>Fragmentos de Marte chegaram à Terra</h3>
+          <p>Meteoritos identificados como marcianos confirmam que rochas podem ser ejetadas, atravessar o espaço e alcançar a Terra. Isso não mostra que continham microrganismos vivos. [<sup><a href="#ref-1">1</a></sup>]</p>
+        </article>
+        <article class="evidence-card">
+          <span class="tag">Resultado de laboratório</span>
+          <h3>Alguns organismos resistiram a testes específicos</h3>
+          <p>Estudos recuperaram microrganismos após pressões ou impactos simulados, nas condições testadas. Outros expuseram agregados bacterianos ao exterior da Estação Espacial Internacional. Nenhum reproduziu toda a sequência Marte–Terra. [<sup><a href="#ref-3">3</a></sup>] [<sup><a href="#ref-4">4</a></sup>] [<sup><a href="#ref-5">5</a></sup>] [<sup><a href="#ref-6">6</a></sup>]</p>
+        </article>
+        <article class="evidence-card">
+          <span class="tag model">Modelo</span>
+          <h3>Trajetórias rápidas são possíveis em simulações</h3>
+          <p>Modelos orbitais encontram cenários em que material lançado de Marte alcançaria a Terra em anos ou décadas. Um desses estudos ampliou artificialmente o raio da Terra para contar impactos e depois normalizou os resultados; as contagens do alvo ampliado não são impactos observados nem probabilidades de vida transferida. [<sup><a href="#ref-2">2</a></sup>]</p>
+        </article>
+        <article class="evidence-card">
+          <span class="tag model">Síntese e inferência</span>
+          <h3>Sobreviver a uma etapa não fecha a cadeia</h3>
+          <p>Uma análise de 2026 combina modelos de ejeção, trânsito, blindagem e entrada, além de resultados experimentais. Ela não calcula uma probabilidade absoluta de origem da vida porque faltam dados sobre organismos doadores, quantidade de rochas biologicamente carregadas e estabelecimento após a chegada. É um preprint, não uma prova. [<sup><a href="#ref-1">1</a></sup>]</p>
+        </article>
+        <article class="evidence-card">
+          <span class="tag hypothesis">Hipótese</span>
+          <h3>Vida transferida e estabelecida não foi demonstrada</h3>
+          <p>Seria preciso que um organismo existisse em Marte, sobrevivesse à cadeia de transporte e se estabelecesse na Terra. As fontes citadas não confirmam vida marciana nem microrganismos em meteoritos marcianos. A possibilidade permanece hipótese, não descoberta. [<sup><a href="#ref-1">1</a></sup>] [<sup><a href="#ref-7">7</a></sup>]</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="pressure-section" id="pressao" aria-labelledby="pressao-titulo">
+      <div class="section-head">
+        <p class="section-kicker">Um caso recente, lido com cuidado</p>
+        <h2 id="pressao-titulo">O que o experimento de pressão mediu</h2>
+        <p class="section-intro">Zhao e colegas aplicaram uma pressão transitória controlada a <i>Deinococcus radiodurans</i>, uma bactéria terrestre resistente, e compararam a capacidade de formar colônias com controles sem impacto. Os valores abaixo são sobrevivência relativa no ensaio, não a chance de vida sobreviver a uma viagem interplanetária. [<sup><a href="#ref-3">3</a></sup>]</p>
+      </div>
+      <div class="table-wrap" role="region" aria-label="Tabela de pressões e sobrevivência no estudo de Zhao" tabindex="0">
+        <table>
+          <thead>
+            <tr><th scope="col">Pressão no ensaio</th><th scope="col">Sobrevivência relativa</th><th scope="col">Como interpretar</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>1,4 GPa</td><td>cerca de 95%</td><td>Resultado experimental; menor pressão mensurável com precisão no aparato.</td></tr>
+            <tr><td>1,6 GPa</td><td>cerca de 94%</td><td>Resultado experimental, relativo ao controle sem impacto.</td></tr>
+            <tr><td>1,9 GPa</td><td>cerca de 86%</td><td>Resultado experimental, relativo ao controle sem impacto.</td></tr>
+            <tr><td>2,4 GPa</td><td>cerca de 60%</td><td>Resultado experimental; houve sinais de dano celular em parte das amostras.</td></tr>
+            <tr><td>2,9 GPa</td><td>menos de 10%, sem valor preciso</td><td>Erro de diluição/placagem; o artigo indica uma faixa muito ampla, aproximadamente de 10⁻¹ a 10⁻⁴.</td></tr>
+            <tr><td>3,1 GPa</td><td>abaixo de 10⁻⁶</td><td>Extrapolação de um ajuste matemático, não uma medição direta nessa pressão.</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <p class="table-note">GPa = gigapascal. As porcentagens de 1,4 a 2,4 GPa são relativas aos controles sem impacto, não a uma contagem absoluta de cada célula inicialmente inoculada.</p>
+      <div class="caveat-grid">
+        <div class="caveat"><strong>A pressão de Marte é estimada, não medida aqui.</strong> O artigo cita simulações anteriores que estimam menos de 5 GPa para ejecta marcianos que atingem a velocidade de escape. Essa faixa vem de modelos, não do experimento de Zhao, e não se aplica uniformemente a toda rocha ejetada. [<sup><a href="#ref-3">3</a></sup>]</div>
+        <div class="caveat"><strong>A quantidade inicial também tem incerteza.</strong> A carga nominal era de aproximadamente 10⁹ células por amostra, mas o artigo não informa uma incerteza numérica para o número inicial de células viáveis. Portanto, não transforme a porcentagem do ensaio numa taxa natural de sobrevivência. [<sup><a href="#ref-3">3</a></sup>]</div>
+      </div>
+      <p class="table-note">A pressão transitória foi aplicada em um aparato de laboratório por cerca de microssegundos. Não foi uma ejeção natural de Marte nem uma viagem por rocha no espaço.</p>
+    </section>
+
+    <section class="sequence" id="etapas" aria-labelledby="etapas-titulo">
+      <div class="section-head">
+        <p class="section-kicker">A cadeia completa</p>
+        <h2 id="etapas-titulo">Cinco etapas, nenhuma história inteira observada</h2>
+        <p class="section-intro">A litopanspermia exige mais do que uma célula resistir a um choque. Cada passo precisa acontecer, na ordem certa, e o último precisa resultar em vida capaz de persistir.</p>
+      </div>
+      <div class="steps">
+        <article class="step"><span class="step-number">01</span><h3>Ejeção</h3><p>Impacto lança uma rocha com microrganismos. Simulações e testes de choque informam esta etapa, não a provam em Marte.</p></article>
+        <article class="step"><span class="step-number">02</span><h3>Trânsito</h3><p>Radiação, vácuo, tempo e blindagem importam. O Tanpopo testou pellets na órbita baixa, não em rota interplanetária. [<sup><a href="#ref-6">6</a></sup>]</p></article>
+        <article class="step"><span class="step-number">03</span><h3>Chegada</h3><p>Uma rocha atinge a Terra. Meteoritos confirmam a chegada de rochas, não de organismos viáveis. [<sup><a href="#ref-1">1</a></sup>]</p></article>
+        <article class="step"><span class="step-number">04</span><h3>Sobrevivência</h3><p>Micróbios precisam resistir ao impacto e à entrada. Experimentos cobrem condições parciais, com organismos e alvos específicos.</p></article>
+        <article class="step"><span class="step-number">05</span><h3>Estabelecimento</h3><p>Vida precisa permanecer viável, encontrar condições adequadas e se reproduzir. As fontes não demonstram essa etapa.</p></article>
+      </div>
+    </section>
+
+    <section class="callout" aria-labelledby="burchell-titulo">
+      <p class="section-kicker">Correção importante</p>
+      <h2 id="burchell-titulo">O estudo de Burchell foi um experimento de laboratório</h2>
+      <p>Projéteis cerâmicos contendo microrganismos foram disparados contra alvos de ágar nutriente ou gelo. Os pesquisadores recuperaram organismos cultiváveis e estimaram pressões de choque por métodos e modelos. Não observaram nem reproduziram uma ejeção planetária natural. A descrição adequada é <strong>“sobrevivência após impactos simulados, nas condições testadas”</strong>. As quantidades iniciais e as frações de sobrevivência também têm incerteza relevante. [<sup><a href="#ref-4">4</a></sup>]</p>
+    </section>
+
+    <section class="callout" aria-labelledby="titulos-titulo" style="background:#eee2c9">
+      <p class="section-kicker">Manchetes e limites</p>
+      <h2 id="titulos-titulo">“Pode viajar” não significa “viajou”</h2>
+      <p>Uma notícia da Johns Hopkins resumiu o estudo de Zhao como a possibilidade de microrganismos “saltarem” entre planetas. O artigo primário, porém, mediu a resposta de uma bactéria terrestre à pressão breve em laboratório. A transferência natural Marte–Terra é uma interpretação hipotética, não uma observação daquele experimento. [<sup><a href="#ref-8">8</a></sup>] [<sup><a href="#ref-3">3</a></sup>]</p>
+    </section>
+
+    <section class="callout" aria-labelledby="biosseguranca-titulo" style="background:#e7e4d9">
+      <p class="section-kicker">Um contexto diferente</p>
+      <h2 id="biosseguranca-titulo">Biossegurança não é prova de vida em Marte</h2>
+      <p>Estudos de retorno de amostras discutem contenção e possíveis métodos de inativação para proteger a Terra caso material de Marte volte. Essa precaução trata de gestão de risco e lacunas de conhecimento, não de evidência de que Marte tenha vida. O próprio trabalho de consenso aponta que condições de esterilização precisam ser validadas. [<sup><a href="#ref-7">7</a></sup>]</p>
+    </section>
+
+    <section class="sources" id="referencias" aria-labelledby="referencias-titulo">
+      <div class="section-head">
+        <p class="section-kicker">Leitura direta</p>
+        <h2 id="referencias-titulo">Referências</h2>
+        <p class="section-intro">Artigos e fontes originais. Preprints e divulgação institucional estão identificados como tais.</p>
+      </div>
+      <ol class="source-list">
+        <li id="ref-1"><a href="https://arxiv.org/html/2604.03916v2" target="_blank" rel="noopener noreferrer">Turyshev (2026), “Natural Lithopanspermia to Earth: Transport, Shielding, and Survival Limits…”</a><span class="source-status">Preprint arXiv v2; síntese e modelagem, sem confirmação de publicação em periódico na página consultada.</span></li>
+        <li id="ref-2"><a href="https://arxiv.org/abs/2605.15595" target="_blank" rel="noopener noreferrer">Davis et al. (2026), “Could Life Have Been Transferred From Mars To Earth?”</a><span class="source-status">Preprint arXiv; o manuscrito declara aceite para anais de conferência revisados por pares, sem volume ou DOI final confirmado.</span></li>
+        <li id="ref-3"><a href="https://academic.oup.com/pnasnexus/article/5/3/pgag018/8503064" target="_blank" rel="noopener noreferrer">Zhao et al. (2026), “Extremophile survives the transient pressures associated with impact-induced ejection from Mars”</a><span class="source-status">PNAS Nexus 5(3), pgag018. DOI: 10.1093/pnasnexus/pgag018.</span></li>
+        <li id="ref-4"><a href="https://academic.oup.com/mnras/article/352/4/1273/1076022" target="_blank" rel="noopener noreferrer">Burchell et al. (2004), “Survival of bacteria and spores under extreme shock pressures”</a><span class="source-status">Monthly Notices of the Royal Astronomical Society 352(4), 1273–1278. DOI: 10.1111/j.1365-2966.2004.08015.x.</span></li>
+        <li id="ref-5"><a href="https://pubmed.ncbi.nlm.nih.gov/18237257/" target="_blank" rel="noopener noreferrer">Horneck et al. (2008), “Microbial rock inhabitants survive hypervelocity impacts on Mars-like host planets”</a><span class="source-status">Astrobiology 8(1), 17–44. DOI: 10.1089/ast.2007.0134. Texto integral restrito; os detalhes citados vêm do resumo e dos metadados editoriais.</span></li>
+        <li id="ref-6"><a href="https://www.frontiersin.org/journals/microbiology/articles/10.3389/fmicb.2020.02050/full" target="_blank" rel="noopener noreferrer">Kawaguchi et al. (2020), “DNA Damage and Survival Time Course of Deinococcal Cell Pellets During 3 Years of Exposure to Outer Space”</a><span class="source-status">Frontiers in Microbiology 11:2050. DOI: 10.3389/fmicb.2020.02050.</span></li>
+        <li id="ref-7"><a href="https://www.cambridge.org/core/journals/international-journal-of-astrobiology/article/biological-safety-in-the-context-of-backward-planetary-protection-and-mars-sample-return-conclusions-from-the-sterilization-working-group/B541CA22933846952EC723FD2514B6F4" target="_blank" rel="noopener noreferrer">Craven et al. (2021), “Biological safety in the context of backward planetary protection and Mars Sample Return”</a><span class="source-status">International Journal of Astrobiology 20(1), 1–28. DOI: 10.1017/S1473550420000397.</span></li>
+        <li id="ref-8"><a href="https://me.jhu.edu/news/ramesh-study-shows-life-forms-can-planet-hop-on-asteroid-debris-and-survive/" target="_blank" rel="noopener noreferrer">Johns Hopkins University (2026), divulgação sobre o estudo de Zhao</a><span class="source-status">Notícia institucional secundária, não fonte primária dos resultados.</span></li>
+      </ol>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p>Litopanspermia Marte–Terra · Evidências, modelos e limites</p>
+      <p>Esta página não afirma uma descoberta comprovada de vida transferida.</p>
+    </div>
+  </footer>
+</body>
+</html>
