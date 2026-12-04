@@ -42,19 +42,26 @@ A página distingue quatro tipos de afirmação:
 
 A atualização de 4 de dezembro de 2026 amplia o histórico para origem da vida, biossinais detectáveis, preservação e missões atuais ou planejadas. Ela não altera a conclusão central sobre litopanspermia: o transporte de rochas é observado, a transferência de vida não. [Leia o registro datado e suas fontes](docs/research/2026-12-04-origem-e-biossinais.md).
 
+O estudo detalhado de Bright Angel agora tem uma [página pública](https://aetheria-by.github.io/aetheria-litopanspermia-marte-terra/origem-da-vida-e-biossinais-em-marte/) e uma [pasta própria no repositório](docs/origem-da-vida-e-biossinais-em-marte/), separadas da página de litopanspermia Marte–Terra. A adição reúne medições do rover, análises de 2026, hipóteses concorrentes e limites, sem substituir o registro geral já publicado.
+
 ## Estrutura do repositório
 
 ```
 .
 ├── README.md          # este arquivo: o que é, o que não afirma, como ler
 └── docs/
-    ├── index.html      # página pública (GitHub Pages)
-    └── research/
-        └── 2026-12-04-origem-e-biossinais.md  # atualização de pesquisa com fontes
+    ├── index.html      # página pública sobre litopanspermia Marte–Terra
+    ├── research/
+    │   └── 2026-12-04-origem-e-biossinais.md  # síntese geral de pesquisa
+    └── origem-da-vida-e-biossinais-em-marte/
+        ├── index.html
+        ├── 2026-12-04-bright-angel.md          # adição datada sobre Bright Angel
+        └── assets/                              # imagens NASA/JPL com créditos
 ```
 
-- `docs/index.html` é a página publicada. É um arquivo único, sem dependências de build.
-- `docs/research/` preserva atualizações datadas sem substituir a síntese anterior.
+- `docs/index.html` continua sendo a página de litopanspermia, em um arquivo sem dependências de build.
+- `docs/origem-da-vida-e-biossinais-em-marte/` contém uma área pública independente, também estática, sobre origem da vida e biossinais em Marte.
+- `docs/research/` preserva a síntese geral e atualizações datadas sem substituir o histórico.
 - Não há dados privados neste repositório.
 
 ## Fontes principais
