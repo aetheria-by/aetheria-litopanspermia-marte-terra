@@ -1,8 +1,8 @@
 # Aetheria — Litopanspermia Marte–Terra
 
-**Página pública:** https://pesquisas-independentes.github.io/aetheria-litopanspermia-marte-terra/
+**Página pública:** https://aetheria-by.github.io/aetheria-litopanspermia-marte-terra/
 
-**Repositório:** https://github.com/pesquisas-independentes/aetheria-litopanspermia-marte-terra
+**Repositório:** https://github.com/aetheria-by/aetheria-litopanspermia-marte-terra
 
 Aetheria é a identidade pública das pesquisas independentes publicadas na conta neutra `pesquisas-independentes`. Este repositório apresenta o que a ciência sabe — e o que ainda não sabe — sobre a hipótese de litopanspermia entre Marte e a Terra: rochas marcianas chegaram à Terra, mas a transferência de vida ainda não foi demonstrada.
 
