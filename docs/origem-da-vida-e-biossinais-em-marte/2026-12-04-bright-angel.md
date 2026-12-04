@@ -2,7 +2,9 @@
 
 **Atualização de pesquisa, 4 de dezembro de 2026.** Esta página trata, à parte da síntese sobre litopanspermia Marte–Terra, do caso Bright Angel e de sua interpretação científica. A discussão mais ampla sobre abiogênese, preservação e capacidades das missões encontra-se no [registro geral de pesquisa de 4 de dezembro de 2026](../research/2026-12-04-origem-e-biossinais.md).
 
-**Conclusão:** Em Bright Angel, sinais de carbono orgânico e padrões químicos e mineralógicos detectou a Perseverance, tornando o local relevante na busca por biossinais. A associação entre carbono, provável fosfato ferroso e provável sulfeto de ferro poderia resultar de reações redox microbianas, propôs o artigo de 2025. Compatível com os dados é a hipótese, não a detecção de vida. Inferidas são as fases minerais específicas; mecanismos abióticos continuam possíveis, e nenhuma amostra foi analisada em laboratório terrestre. Melhor distinguir as hipóteses poderiam análises laboratoriais; contudo, o orçamento federal dos EUA para 2026 cancelou o programa anterior Mars Sample Return, informa a página oficial atual da NASA, que não apresenta cronograma autorizado para o retorno [1] [2] [6].
+**Conclusão:** Em Bright Angel, sinais de carbono orgânico e padrões químicos e mineralógicos detectou a Perseverance, tornando o local relevante na busca por biossinais. A associação entre carbono, provável fosfato ferroso e provável sulfeto de ferro poderia resultar de reações redox microbianas, propôs o artigo de 2025. Compatível com os dados é a hipótese, não a detecção de vida. Inferidas são as fases minerais específicas; mecanismos abióticos continuam possíveis, e nenhuma amostra foi analisada em laboratório terrestre [1] [2].
+
+Melhor distinguir as hipóteses poderiam análises laboratoriais. Sobre o retorno, a página da NASA descreve a campanha como proposta; a explicação do acordo de dotações dos EUA para 2026 declarou que não apoiaria o programa Mars Sample Return existente e destinou US$ 110 milhões a Mars Future Missions, inclusive esforços tecnológicos herdados de MSR. Tal rubrica não aprova, por si, nova arquitetura de retorno nem fixa data para as amostras [6] [10].
 
 ![A região de Bright Angel vista pela câmera de navegação da Perseverance](assets/pia26336-bright-angel.webp)
 
@@ -66,7 +68,7 @@ Maior sensibilidade, resolução e flexibilidade analítica podem oferecer os la
 
 **Amostras futuras:** sedimentos finos e certas associações minerais podem ser bons alvos para preservação, mas o resultado dependerá do ponto amostrado, da heterogeneidade, da alteração, da quantidade de material e da sensibilidade analítica. Os artigos e as fontes consultados não sustentam uma probabilidade numérica de detectar biossinais em outras amostras; por isso, não atribuo uma porcentagem.
 
-**Estado do retorno:** Sapphire Canyon foi coletada pela Perseverance em Cheyava Falls e segue entre as amostras marcianas, sem análise laboratorial terrestre publicada. A página oficial da NASA informa o cancelamento do programa Mars Sample Return existente, cujo financiamento foi eliminado pelo orçamento federal dos EUA para 2026. Por si só, a verba indicada para “Mars Future Missions” não define arquitetura aprovada nem data de retorno. Assim, qualquer discussão sobre testes em Terra depende de uma missão ou decisão futura; não se trata de uma etapa de retorno atualmente agendada [2] [6].
+**Estado do retorno:** Sapphire Canyon foi coletada pela Perseverance em Cheyava Falls e segue entre as amostras marcianas, sem análise laboratorial terrestre publicada. A explicação do acordo de dotações dos EUA para 2026 declara que o acordo não apoia o programa Mars Sample Return existente e destina US$ 110 milhões a Mars Future Missions, inclusive a esforços tecnológicos herdados de MSR. Essa rubrica não aprova, por si, uma arquitetura de retorno nem fixa data. A página da NASA descreve a campanha como proposta; nas fontes aqui citadas, não se apresenta cronograma aprovado para o retorno [6] [10].
 
 ## O que esta evidência não demonstra
 
@@ -85,7 +87,8 @@ Maior sensibilidade, resolução e flexibilidade analítica podem oferecer os la
 [3]: https://www.science.org/doi/10.1126/sciadv.adx0047 "Murphy et al. (2026), Spatially distributed complex organic matter detected in an ancient river valley in Jezero crater, Mars"
 [4]: https://agupubs.onlinelibrary.wiley.com/doi/10.1029/2025JE009420 "Jones et al. (2026), A fluvio-lacustrine environment preserved in the Jezero crater inlet channel, Neretva Vallis, Mars"
 [5]: https://www.jpl.nasa.gov/images/pia26368-perseverance-finds-a-rock-with-leopard-spots/ "NASA/JPL-Caltech/MSSS, Perseverance Finds a Rock With ‘Leopard Spots’"
-[6]: https://science.nasa.gov/mission/mars-sample-return/ "NASA, Mars Sample Return mission page and current program status"
+[6]: https://science.nasa.gov/mission/mars-sample-return/ "NASA (2026), Mars Sample Return, página oficial da campanha proposta"
 [7]: https://pmc.ncbi.nlm.nih.gov/articles/PMC11745396/ "McSween Jr. et al. (2025), Perspectives on Mars Sample Return: A critical resource for planetary science and exploration"
 [8]: https://www.jpl.nasa.gov/news/searching-for-life-in-nasas-perseverance-mars-samples/ "NASA/JPL (2021), Searching for Life in NASA’s Perseverance Mars Samples"
 [9]: https://www.jpl.nasa.gov/images/pia26336-perseverance-views-bright-angel/ "NASA/JPL-Caltech, Perseverance Views ‘Bright Angel’"
+[10]: https://www.govinfo.gov/content/pkg/CREC-2026-01-08/html/CREC-2026-01-08-pt3-PgH255.htm "U.S. Congress (2026), Congressional Record, explicação do acordo de dotações para Mars Future Missions"

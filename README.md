@@ -4,7 +4,7 @@
 
 **Repositório:** https://github.com/aetheria-by/aetheria-litopanspermia-marte-terra
 
-Às pesquisas independentes publicadas na conta neutra `pesquisas-independentes` dá Aetheria identidade pública. Neste repositório reúne-se o que a ciência sabe, e ainda não sabe, sobre a hipótese de litopanspermia entre Marte e a Terra. À Terra chegaram rochas marcianas; a transferência de vida, porém, demonstrada não foi.
+Neste repositório reúne-se o que a ciência sabe, e ainda não sabe, sobre a hipótese de litopanspermia entre Marte e a Terra. À Terra chegaram rochas marcianas; a transferência de vida, porém, demonstrada não foi.
 
 ## Escopo
 
@@ -89,6 +89,6 @@ Na seção de referências da página pública está a lista completa, com o ní
 
 Bem-vindas são correções amparadas em fonte primária. Ao propor uma, indique o trecho, a fonte e o que muda na conclusão; não generalize um resultado para condições que o estudo não testou.
 
-## Aetheria
+## Identidade pública
 
-Às publicações desta conta neutra de pesquisa, sem nome pessoal, serve Aetheria de nome público. Para pesquisas diversas, usa-se a conta `pesquisas-independentes`.
+Aetheria é o nome público destas pesquisas independentes, publicadas pelo perfil `aetheria-by`.
