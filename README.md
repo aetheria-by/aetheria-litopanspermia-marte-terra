@@ -1,14 +1,13 @@
 # Aetheria — Litopanspermia Marte–Terra
 
 **Página pública:** https://aetheria-by.github.io/aetheria-litopanspermia-marte-terra/
-
 **Repositório:** https://github.com/aetheria-by/aetheria-litopanspermia-marte-terra
 
-Neste repositório reúne-se o que a ciência sabe, e ainda não sabe, sobre a hipótese de litopanspermia entre Marte e a Terra. À Terra chegaram rochas marcianas; a transferência de vida, porém, demonstrada não foi.
+Neste repositório reúne-se quanto a ciência sabe, e ainda não sabe, acerca da hipótese de litopanspermia entre Marte e a Terra. À Terra chegaram rochas marcianas; a transferência de vida, porém, demonstrada não foi.
 
 ## Escopo
 
-Da transferência de vida entre Marte e a Terra trata esta página de síntese em português, com evidências, experimentos, modelos e hipóteses. Também acompanham o histórico de pesquisa a possível origem da vida em Marte, os biossinais, sua preservação e aquilo que as missões conseguem detectar, sempre com limites e referências científicas.
+Da transferência de vida entre Marte e a Terra trata esta página de síntese em português, com evidências, experimentos, modelos e hipóteses acerca de litopanspermia. Também acompanham o histórico de pesquisa a possível origem da vida em Marte, os biossinais, sua preservação e aquilo que as missões conseguem detectar, sempre com limites e referências científicas.
 
 ## O que não afirmamos
 
@@ -21,15 +20,15 @@ Da transferência de vida entre Marte e a Terra trata esta página de síntese e
 
 Quatro tipos de afirmação distingue a página:
 
-- **Evidências:** o que foi observado e medido, com fonte primária.
-- **Experimentos:** o que foi testado em laboratório ou em órbita, nas condições testadas e com limites explícitos.
-- **Modelos:** o que foi calculado a partir de hipóteses declaradas, com intervalos e sensibilidade; não é uma medição.
+- **Evidências:** o que se observou e mediu, com fonte primária.
+- **Experimentos:** o que se testou em laboratório ou em órbita, nas condições testadas e com limites explícitos.
+- **Modelos:** o que se calculou a partir de hipóteses declaradas, com intervalos e sensibilidade; não é uma medição.
 - **Hipóteses:** o que permanece em aberto, acompanhado do teste que poderia enfraquecê-lo ou fortalecê-lo.
 
 ## Principais conclusões, com calibração
 
-- **Entrega de tijolos, observada:** aminoácidos, nucleobases, ribose e outros compostos foram encontrados em meteoritos e em amostras pristinas de Ryugu e Bennu, com evidência isotópica e racêmica de origem extraterrestre e abiótica.
-- **Entrega de vida, não demonstrada:** nenhum nucleosídeo, nucleotídeo, oligonucleotídeo ou membrana montada foi relatado nesses inventários; nenhum estudo citado demonstra que a panspermia realmente ocorreu.
+- **Entrega de tijolos, observada:** aminoácidos, nucleobases, ribose e outros compostos encontraram-se em meteoritos e em amostras pristinas de Ryugu e Bennu, com evidência isotópica e racêmica de origem extraterrestre e abiótica.
+- **Entrega de vida, não demonstrada:** nenhum nucleosídeo, nucleotídeo, oligonucleotídeo ou membrana montada se relatou nesses inventários; nenhum estudo citado demonstra que a panspermia realmente ocorreu.
 - **Gargalo do nucleosídeo:** Powner et al. (2009) demonstraram em laboratório uma rota para ribonucleotídeos pirimidínicos ativados, sem montar ribose e base separadamente. Isso estabelece plausibilidade química, não prova de ocorrência na Terra primitiva; não faz purinas nem produz RNA autorreplicante ou vida.
 - **Transporte:** os tempos de trânsito formam uma distribuição, não um valor único. A sobrevivência ao choque e à radiação depende da espécie, da matriz, do regime de pressão e do método. Burchell et al. (2004) mediram recuperação após impactos simulados com projéteis cerâmicos porosos contra ágar ou gelo; não observaram ejeção planetária natural. As pressões são estimadas por modelo, e a carga inicial pode ter incerteza de até um fator 10.
 - **N_arr:** número esperado de chegadas viáveis, não probabilidade de colonização. Chegada e estabelecimento são etapas distintas. N_arr > 1 é um limiar de trabalho, não prova de ocorrência.
@@ -78,9 +77,9 @@ De uma [página pública](https://aetheria-by.github.io/aetheria-litopanspermia-
 - Naraoka et al. (2023). Soluble organic molecules in samples of the carbonaceous asteroid (162173) Ryugu. *Science* 379:eabn9033.
 - Oba et al. (2023). Uracil in the carbonaceous asteroid (162173) Ryugu. *Nat. Commun.* 14:1292. https://pmc.ncbi.nlm.nih.gov/articles/PMC10030641/
 - Glavin et al. (2025). Abundant ammonia and nitrogen-rich soluble organic matter in samples from asteroid (101955) Bennu. *Nat. Astron.* https://www.nature.com/articles/s41550-024-02472-9
-- Zhao et al. (2026). Colony formation of *D. radiodurans* after dynamic compression. https://doi.org/10.1093/pnasnexus/pgag018 — células úmidas e confinadas, sem onda de choque clássica; ponto de 2,9 GPa com contagem imprecisa. Não é ensaio de ejeção em rocha.
-- Willis et al. (2006). Survival of *E. coli* in suspension after shocks of 220–260 MPa. https://doi.org/10.1016/j.epsl.2006.03.054 — espécies, regime e métodos diferem; não é comparação direta com Zhao et al.
-- Turyshev (2026). Natural Lithopanspermia to Earth, v3, pré-publicação. https://arxiv.org/html/2604.03916 — modelo semianalítico, não medição. Transporte de vida é distinto da origem inicial da vida.
+- Zhao et al. (2026). Colony formation of *D. radiodurans* after dynamic compression. https://doi.org/10.1038/s41598-026-37134-5 – células úmidas e confinadas, sem onda de choque clássica; ponto de 2,9 GPa com contagem imprecisa. Não é ensaio de ejeção em rocha.
+- Willis et al. (2006). Survival of *E. coli* in suspension after shocks of 220–260 MPa. https://doi.org/10.1016/j.epsl.2006.03.054 – espécies, regime e métodos diferem; não é comparação direta com Zhao et al.
+- Turyshev (2026). Natural Lithopanspermia to Earth, v3, pré-publicação. https://arxiv.org/html/2604.03916 – modelo semianalítico, não medição. Transporte de vida é distinto da origem inicial da vida.
 - National Academies (2026). *A Science Strategy for the Human Exploration of Mars*, Appendix G. https://www.nationalacademies.org/read/28594/chapter/16
 
 Na seção de referências da página pública está a lista completa, com o nível de verificação de cada fonte.
