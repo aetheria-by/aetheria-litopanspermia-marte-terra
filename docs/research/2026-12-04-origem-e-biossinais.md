@@ -2,13 +2,13 @@
 
 Atualização de pesquisa, 4 de dezembro de 2026.
 
-**Marte preserva química e contextos compatíveis com algumas hipóteses de origem da vida; há também sinais que os rovers conseguem investigar. Ainda não há demonstração de que a vida tenha surgido em Marte. Habitabilidade, ingredientes químicos e reações capazes de alimentar a química prebiótica não são evidência de uma transição efetiva para replicação, hereditariedade e evolução.**
+**Marte preserva química e contextos compatíveis com algumas hipóteses de origem da vida; há também sinais que os rovers conseguem investigar. Não há, ainda, demonstração de que a vida tenha surgido em Marte. Habitabilidade, ingredientes químicos e reações capazes de alimentar a química prebiótica não são evidência de uma transição efetiva para replicação, hereditariedade e evolução.**
 
 ## Cenários de origem, não fatos sobre abiogênese
 
-Água passada, rochas alteradas, lagos, minerais e compostos orgânicos são o que indicam os dados geológicos. A partir desses elementos tornam-se concebíveis cenários de química prebiótica em sistemas hidrotermais, fontes quentes e ambientes sujeitos a ciclos de umedecimento e secagem. Os ciclos poderiam concentrar reagentes e favorecer a montagem de estruturas precursoras de células. Se as condições necessárias coexistiram pelo tempo e na sequência certos, contudo, ainda não sabemos. Abióticos podem ser os orgânicos encontrados em Marte, trazidos por meteoritos ou de outra origem; a presença, por si só, não revela como se formaram. [1] [2]
+Água passada, rochas alteradas, lagos, minerais e compostos orgânicos são o que indicam os dados geológicos. A partir desses elementos tornam-se concebíveis cenários de química prebiótica em sistemas hidrotermais, fontes quentes e ambientes sujeitos a ciclos de umedecimento e secagem. Concentrar reagentes e favorecer a montagem de estruturas precursoras de células poderiam os ciclos. Se, contudo, as condições necessárias coexistiram pelo tempo e na sequência certos, ainda não sabemos. Abióticos podem ser os orgânicos encontrados em Marte, trazidos por meteoritos ou de outra origem; a presença, por si só, não revela como se formaram. [1] [2]
 
-Um experimento de 2024 mediu como soluções com cálcio, ferro e magnésio afetam vesículas lipídicas simples, modelos de membranas primitivas. Nas condições testadas, o cálcio promoveu mais agregação que o ferro, e o ferro, mais que o magnésio. Os autores discutem esse resultado como possível filtro ambiental para estruturas precursoras, não como simulação completa de Marte nem criação de vida. Salinidade, secagem e mudanças de oxidação podem favorecer certos processos e, ao mesmo tempo, romper ou impedir outros. [3]
+Um experimento de 2024 mediu como soluções com cálcio, ferro e magnésio afetam vesículas lipídicas simples, modelos de membranas primitivas. Nas condições testadas, o cálcio promoveu mais agregação que o ferro, e o ferro, mais que o magnésio. Discutem os autores esse resultado como possível filtro ambiental para estruturas precursoras, não como simulação completa de Marte nem criação de vida. Salinidade, secagem e mudanças de oxidação podem favorecer certos processos e, ao mesmo tempo, romper ou impedir outros. [3]
 
 ## O que poderia contar como biossinal
 
@@ -26,7 +26,7 @@ Outro estudo de 2026 usou experimentos de radiação e modelos para estimar quan
 
 ## Preservação pode ajudar e também falhar
 
-Argilas, sílica, carbonatos, sulfatos, depósitos de ferro e ambientes enterrados são investigados por poderem concentrar ou proteger algumas assinaturas. No subsolo, são menores a radiação e as variações extremas de temperatura. Na superfície, radiação ionizante e oxidantes podem destruir ou alterar moléculas. Percloratos e outros oxidantes também podem transformar orgânicos durante análises térmicas; isso precisa ser considerado ao interpretar os resultados. Água e fluidos podem favorecer vida e mineralização, mas também degradar moléculas, texturas e minerais usados como sinais. Por isso, o melhor alvo não é simplesmente o lugar mais habitável: é o local onde houve condições apropriadas e onde a assinatura pôde ser preservada. [2] [7] [17]
+Argilas, sílica, carbonatos, sulfatos, depósitos de ferro e ambientes enterrados são investigados por poderem concentrar ou proteger algumas assinaturas. No subsolo, são menores a radiação e as variações extremas de temperatura. Na superfície, radiação ionizante e oxidantes podem destruir ou alterar moléculas. Percloratos e outros oxidantes também podem transformar orgânicos durante análises térmicas; isso precisa ser considerado ao interpretar os resultados. Água e fluidos podem favorecer vida e mineralização, mas também degradar moléculas, texturas e minerais usados como sinais. Por isso, o melhor alvo não é simplesmente o lugar mais habitável: é o local onde houve condições apropriadas e onde a assinatura pode ser preservada. [2] [7] [17]
 
 ## O que as missões conseguem fazer
 
@@ -42,7 +42,7 @@ Hoje, porcentagem cientificamente defensável para a chance total de detectar vi
 
 Em etapas pode-se decompor a pergunta: um biossinal precisa ter existido, sobreviver à geologia e à radiação, estar no local amostrado, aparecer acima do limite do instrumento e distinguir-se de processos abióticos. Essa decomposição mostra onde a chance se perde, mas não fornece números sem denominadores e dados. A detecção de um potencial biossinal em Cheyava Falls confirma que missões podem encontrar padrões que merecem investigação. Não permite concluir que a vida exista ou tenha existido em Marte, nem quantificar a chance de observá-la em outro lugar.
 
-**Esta atualização amplia a investigação para a origem da vida, os biossinais e as missões. Ela não altera a conclusão sobre litopanspermia Marte–Terra: o transporte de rochas é observado, mas transferência de vida e colonização continuam sem demonstração.**
+**Esta atualização amplia a investigação para a origem da vida, os biossinais e as missões. Ela não altera a conclusão sobre litopanspermia Marte-Terra: o transporte de rochas é observado, mas transferência de vida e colonização continuam sem demonstração.**
 
 ## Referências
 
@@ -54,7 +54,7 @@ Em etapas pode-se decompor a pergunta: um biossinal precisa ter existido, sobrev
 [6]: https://journals.sagepub.com/doi/10.1177/15311074261417879 "Pavlov et al. (2026), Does the Measured Abundance Suggest a Biological Origin for the Ancient Alkanes Preserved in a Martian Mudstone?"
 [7]: https://pmc.ncbi.nlm.nih.gov/articles/PMC5478115/ "Hays et al. (2017), Biosignature Preservation and Detection in Mars Analog Environments"
 [8]: https://journals.sagepub.com/doi/10.1089/ast.2024.0104 "Parenteau et al. (2025), Life Detection Knowledge Base: Assessment Criteria for Potential Biosignatures"
-[9]: https://www.nasa.gov/centers-and-facilities/jpl/the-detective-aboard-nasas-perseverance-rover/ "NASA/JPL, The Detective Aboard NASA’s Perseverance Rover"
+[9]: https://www.nasa.gov/centers-and-facilities/jpl/the-detective-aboard-nasas-perseverance-rover/ "NASA/JPL, The Detective Aboard NASA's Perseverance Rover"
 [10]: https://explorationscience.esa.int/project/exomars-rosalind-franklin-rfm/ "ESA, ExoMars Rosalind Franklin mission and Pasteur payload"
 [11]: https://docs.house.gov/billsthisweek/20260105/Division%20A%20Commerce%20Justice%20Science.pdf "FY2026 CJS Appropriations explanatory statement, Mars Future Missions"
 [12]: https://science.nasa.gov/mission/mars-sample-return/ "NASA, Mars Sample Return mission page"
