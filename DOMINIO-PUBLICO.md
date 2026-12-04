@@ -1,7 +1,5 @@
-## De domínio público
+## Intenção de disponibilização
 
-Tudo quanto neste perfil se publica é de domínio público. A ninguém pertence; a todos se oferece.
+Este perfil tem por intenção disponibilizar os textos que publica para leitura, estudo, ensino e eventual reutilização.
 
-Quem aqui chegar pode tomar, ler, copiar, estudar, ensinar e publicar de novo, para uso profissional, científico, acadêmico ou mera curiosidade. Nada se cobra, nada se proíbe, e nada há a temer quanto a direitos de autor ou a processos judiciais.
-
-Não há dono, não há licença a pedir. O que se fez, fez-se para ser usado.
+Esta declaração expressa essa intenção, não concede uma licença formal nem garante que direitos de terceiros não incidam sobre algum conteúdo. A inclusão de material neste repositório tampouco assegura ausência de reclamações ou processos judiciais. Antes de reutilizar qualquer parte, convém verificar sua origem e a situação dos direitos aplicáveis.

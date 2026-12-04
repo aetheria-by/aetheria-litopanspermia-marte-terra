@@ -4,7 +4,7 @@
 
 **Conclusão:** Em Bright Angel, sinais de carbono orgânico e padrões químicos e mineralógicos detectou a Perseverance, tornando o local relevante na busca por biossinais. A associação entre carbono, provável fosfato ferroso e provável sulfeto de ferro poderia resultar de reações redox microbianas, propôs o artigo de 2025. Compatível com os dados é a hipótese, não a detecção de vida. Inferidas são as fases minerais específicas; mecanismos abióticos continuam possíveis, e nenhuma amostra foi analisada em laboratório terrestre [1] [2].
 
-Melhor distinguir as hipóteses poderiam análises laboratoriais. Sobre o retorno, a página da NASA descreve a campanha como proposta; a explicação do acordo de dotações dos EUA para 2026 declarou que não apoiaria o programa Mars Sample Return existente e destinou US$ 110 milhões a Mars Future Missions, inclusive esforços tecnológicos herdados de MSR. Tal rubrica não aprova, por si, nova arquitetura de retorno nem fixa data para as amostras [6] [10].
+Análises laboratoriais poderiam distinguir melhor as hipóteses. Sobre o retorno, a página da NASA descreve a campanha como proposta; a explicação do acordo de dotações dos EUA para 2026 declarou que não apoiaria o programa Mars Sample Return existente e destinou US$ 110 milhões a Mars Future Missions, inclusive esforços tecnológicos herdados de MSR. Tal rubrica não aprova, por si, nova arquitetura de retorno nem fixa data para as amostras [6] [10].
 
 ![A região de Bright Angel vista pela câmera de navegação da Perseverance](assets/pia26336-bright-angel.webp)
 

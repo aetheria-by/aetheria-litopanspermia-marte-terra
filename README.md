@@ -41,7 +41,8 @@ Quatro tipos de afirmação distingue a página:
 
 Na atualização de 4 de dezembro de 2026 acrescentam-se ao histórico a origem da vida, os biossinais detectáveis, a preservação e as missões atuais ou planejadas. A conclusão central sobre litopanspermia permanece: observa-se o transporte de rochas; a transferência de vida, não. [Leia o registro datado e suas fontes](docs/research/2026-12-04-origem-e-biossinais.md).
 
-De uma [página pública](https://aetheria-by.github.io/aetheria-litopanspermia-marte-terra/origem-da-vida-e-biossinais-em-marte/) e de uma [pasta própria no repositório](docs/origem-da-vida-e-biossinais-em-marte/), distintas da página sobre litopanspermia Marte–Terra, dispõe agora o estudo detalhado de Bright Angel. Medições do rover, análises de 2026, hipóteses concorrentes e limites reúne a adição; substituir o registro geral já publicado, não o substitui.
+O estudo detalhado de Bright Angel dispõe agora de uma [página pública própria](https://aetheria-by.github.io/aetheria-litopanspermia-marte-terra/origem-da-vida-e-biossinais-em-marte/) e de uma [pasta própria no repositório](docs/origem-da-vida-e-biossinais-em-marte/), distintas da página sobre litopanspermia Marte–Terra.
+A adição reúne medições do rover, análises de 2026, hipóteses concorrentes e seus limites, sem substituir o registro geral já publicado.
 
 ## Estrutura do repositório
 
@@ -90,4 +91,4 @@ Bem-vindas são correções amparadas em fonte primária. Ao propor uma, indique
 
 ## Identidade pública
 
-Aetheria é o nome público destas pesquisas independentes, publicadas pelo perfil `aetheria-by`.
+Aetheria é a identidade pública deste projeto de pesquisa, publicado pelo perfil `aetheria-by`.
