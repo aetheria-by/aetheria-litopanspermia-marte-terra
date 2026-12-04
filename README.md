@@ -4,11 +4,11 @@
 
 **Repositório:** https://github.com/aetheria-by/aetheria-litopanspermia-marte-terra
 
-Aetheria é a identidade pública das pesquisas independentes publicadas na conta neutra `pesquisas-independentes`. O que a ciência sabe, e o que ainda não sabe, sobre a hipótese de litopanspermia entre Marte e a Terra reúne este repositório. À Terra chegaram rochas marcianas; a transferência de vida não se demonstrou.
+Às pesquisas independentes publicadas na conta neutra `pesquisas-independentes` dá Aetheria identidade pública. Neste repositório reúne-se o que a ciência sabe, e ainda não sabe, sobre a hipótese de litopanspermia entre Marte e a Terra. À Terra chegaram rochas marcianas; a transferência de vida, porém, demonstrada não foi.
 
 ## Escopo
 
-Evidências, experimentos, modelos e hipóteses separa esta página de síntese, em português, sobre a transferência de vida entre Marte e a Terra. O histórico de pesquisa acompanha também a possível origem da vida em Marte, os biossinais, sua preservação e o que as missões conseguem detectar, sempre com limites e referências científicas.
+Da transferência de vida entre Marte e a Terra trata esta página de síntese em português, com evidências, experimentos, modelos e hipóteses. Também acompanham o histórico de pesquisa a possível origem da vida em Marte, os biossinais, sua preservação e aquilo que as missões conseguem detectar, sempre com limites e referências científicas.
 
 ## O que não afirmamos
 
@@ -19,7 +19,7 @@ Evidências, experimentos, modelos e hipóteses separa esta página de síntese,
 
 ## Como ler
 
-A página distingue quatro tipos de afirmação:
+Quatro tipos de afirmação distingue a página:
 
 - **Evidências:** o que foi observado e medido, com fonte primária.
 - **Experimentos:** o que foi testado em laboratório ou em órbita, nas condições testadas e com limites explícitos.
@@ -40,9 +40,9 @@ A página distingue quatro tipos de afirmação:
 
 ## Pesquisa ativa
 
-Origem da vida, biossinais detectáveis, preservação e missões atuais ou planejadas acrescenta ao histórico a atualização de 4 de dezembro de 2026. A conclusão central sobre litopanspermia permanece: observa-se o transporte de rochas; a transferência de vida, não. [Leia o registro datado e suas fontes](docs/research/2026-12-04-origem-e-biossinais.md).
+Na atualização de 4 de dezembro de 2026 acrescentam-se ao histórico a origem da vida, os biossinais detectáveis, a preservação e as missões atuais ou planejadas. A conclusão central sobre litopanspermia permanece: observa-se o transporte de rochas; a transferência de vida, não. [Leia o registro datado e suas fontes](docs/research/2026-12-04-origem-e-biossinais.md).
 
-O estudo detalhado de Bright Angel agora conta com uma [página pública](https://aetheria-by.github.io/aetheria-litopanspermia-marte-terra/origem-da-vida-e-biossinais-em-marte/) e uma [pasta própria no repositório](docs/origem-da-vida-e-biossinais-em-marte/), distintas da página sobre litopanspermia Marte–Terra. A adição reúne medições do rover, análises de 2026, hipóteses concorrentes e limites; não substitui o registro geral já publicado.
+De uma [página pública](https://aetheria-by.github.io/aetheria-litopanspermia-marte-terra/origem-da-vida-e-biossinais-em-marte/) e de uma [pasta própria no repositório](docs/origem-da-vida-e-biossinais-em-marte/), distintas da página sobre litopanspermia Marte–Terra, dispõe agora o estudo detalhado de Bright Angel. Medições do rover, análises de 2026, hipóteses concorrentes e limites reúne a adição; substituir o registro geral já publicado, não o substitui.
 
 ## Estrutura do repositório
 
@@ -83,12 +83,12 @@ O estudo detalhado de Bright Angel agora conta com uma [página pública](https:
 - Turyshev (2026). Natural Lithopanspermia to Earth, v3, pré-publicação. https://arxiv.org/html/2604.03916 — modelo semianalítico, não medição. Transporte de vida é distinto da origem inicial da vida.
 - National Academies (2026). *A Science Strategy for the Human Exploration of Mars*, Appendix G. https://www.nationalacademies.org/read/28594/chapter/16
 
-A lista completa, acompanhada do nível de verificação de cada fonte, está na seção de referências da página pública.
+Na seção de referências da página pública está a lista completa, com o nível de verificação de cada fonte.
 
 ## Correções
 
-Correções com fonte primária são bem-vindas. Ao propor uma, indique o trecho, a fonte e o que muda na conclusão; evite generalizar um resultado para condições que o estudo não testou.
+Bem-vindas são correções amparadas em fonte primária. Ao propor uma, indique o trecho, a fonte e o que muda na conclusão; não generalize um resultado para condições que o estudo não testou.
 
 ## Aetheria
 
-Aetheria é o nome público das publicações desta conta neutra de pesquisa, sem nome pessoal. A conta `pesquisas-independentes` é usada para pesquisas diversas.
+Às publicações desta conta neutra de pesquisa, sem nome pessoal, serve Aetheria de nome público. Para pesquisas diversas, usa-se a conta `pesquisas-independentes`.
