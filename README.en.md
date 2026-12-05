@@ -1,3 +1,8 @@
+**Languages:**
+
+| 🇧🇷<br>**[Português](README.md)** | 🇷🇺<br>**[Русский](README.ru.md)** | 🇬🇧<br>**[English](README.en.md)** | 🇪🇸<br>**[Català](README.ca.md)** |
+|:---:|:---:|:---:|:---:|
+
 > English translation of [README.md](README.md). The Portuguese original is authoritative.
 
 # Aetheria — Lithopanspermia Mars–Earth
