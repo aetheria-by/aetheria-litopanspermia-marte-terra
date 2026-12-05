@@ -199,6 +199,11 @@ def _format_float(value: float) -> str:
     return format(value, ".12g")
 
 
+def _format_sensitivity_parameter(value: float) -> str:
+    """Serialize sensitivity parameters with a lossless float round trip."""
+    return repr(value)
+
+
 def _build_parser() -> argparse.ArgumentParser:
     parser = argparse.ArgumentParser(
         description="Calculate Turyshev's survival-weighted buried fraction F_bur.",
@@ -226,24 +231,149 @@ def _build_parser() -> argparse.ArgumentParser:
         help="one or more minimum protected depths, metres",
     )
     parser.add_argument("--format", choices=("csv", "json"), default="csv", help="output format")
-    parser.add_argument("--sensitivity", action="store_true", help=("Run a small sensitivity grid around the supplied beta and gamma (beta ±0.5, gamma in {2.0, 3.0, 3.5}) and report F_bur for each combination. Does not replace the single-point calculation when omitted."))
+    parser.add_argument(
+        "--sensitivity",
+        action="store_true",
+        help=(
+            "Run a sensitivity grid at the supplied beta (reference point) "
+            "with gamma in {2.0, 3.0}, the cases documented in this tool's "
+            "docs (gamma=2 area-weighted, gamma=3 volume-loaded). "
+            "Additional values are included only when passed explicitly "
+            "with --sensitivity-betas / --sensitivity-gammas, and are "
+            "marked exploratory. Does not replace the single-point "
+            "calculation when omitted."
+        ),
+    )
+    parser.add_argument(
+        "--sensitivity-betas",
+        nargs="+",
+        type=float,
+        default=None,
+        help=(
+            "Extra beta values for --sensitivity mode only. "
+            "Rows with a beta other than 3.5 are marked exploratory: "
+            "outside the cases documented in this tool's docs."
+        ),
+    )
+    parser.add_argument(
+        "--sensitivity-gammas",
+        nargs="+",
+        type=float,
+        default=None,
+        help=(
+            "Extra gamma values for --sensitivity mode only. "
+            "Rows with a gamma other than 2.0 or 3.0 are marked "
+            "exploratory: outside the cases documented in this tool's docs."
+        ),
+    )
     return parser
 
 
-def _sensitivity_grid(*, beta, gamma, r_min, r_max_sh, d_mins) -> list[dict]:
-    betas = sorted({round(beta - 0.5, 6), round(beta, 6), round(beta + 0.5, 6)})
-    gammas = sorted({2.0, 3.0, 3.5, round(gamma, 6)})
-    rows = []
+DOCUMENTED_BETA = 3.5
+DOCUMENTED_GAMMAS = (2.0, 3.0)
+
+
+def _sensitivity_grid(
+    *,
+    beta: float,
+    gamma: float,
+    r_min: float,
+    r_max_sh: float,
+    d_mins: Sequence[float],
+    sensitivity_betas: Sequence[float] | None = None,
+    sensitivity_gammas: Sequence[float] | None = None,
+) -> list[dict]:
+    """Return F_bur for the documented sensitivity grid plus explicit extras.
+
+    The grid always contains the supplied beta (reference point) with
+    gamma in {2.0, 3.0}. Extra values come only from the explicit
+    --sensitivity-betas / --sensitivity-gammas lists. A row is
+    "documented" only when beta is 3.5 and gamma is 2.0 or 3.0, the
+    cases documented in this tool's docs; every other row is
+    "exploratory", meaning only that it lies outside those documented
+    cases, not that the value lacks grounding in other literature.
+    """
+    reference_beta = _finite_float("beta", beta)
+    _finite_float("gamma", gamma)
+    # Preserve supplied finite floats; nearby inputs are distinct values.
+    betas = sorted(
+        {reference_beta}
+        | {_finite_float("sensitivity beta", b) for b in sensitivity_betas or []}
+    )
+    gammas = sorted(
+        set(DOCUMENTED_GAMMAS)
+        | {_finite_float("sensitivity gamma", g) for g in sensitivity_gammas or []}
+    )
+    rows: list[dict] = []
     for b in betas:
         for g in gammas:
             for d in d_mins:
-                rows.append({"beta": b, "gamma": g, "d_min_m": d, "f_bur": calculate_f_bur(beta=b, gamma=g, r_min=r_min, r_max_sh=r_max_sh, d_min=d)})
+                case = "documented" if b == DOCUMENTED_BETA and g in DOCUMENTED_GAMMAS else "exploratory"
+                rows.append(
+                    {
+                        "beta": b,
+                        "gamma": g,
+                        "d_min_m": d,
+                        "f_bur": calculate_f_bur(
+                            beta=b,
+                            gamma=g,
+                            r_min=r_min,
+                            r_max_sh=r_max_sh,
+                            d_min=d,
+                        ),
+                        "case": case,
+                    }
+                )
     return rows
+
+
+def _sensitivity_note(*, results: Sequence[dict]) -> str:
+    """Describe the grid composition and the meaning of exploratory rows."""
+    betas = sorted({row["beta"] for row in results})
+    gammas = sorted({row["gamma"] for row in results})
+    exploratory_betas = [b for b in betas if b != DOCUMENTED_BETA]
+    exploratory_gammas = [g for g in gammas if g not in DOCUMENTED_GAMMAS]
+    note = (
+        "Sensitivity grid: supplied beta (reference point, supplied via --beta) with gamma in "
+        "{2.0, 3.0}, the cases documented in this tool's docs "
+        "(beta=3.5 with gamma=2 area-weighted and gamma=3 volume-loaded). "
+        "Rows marked exploratory lie outside those documented cases; that "
+        "means only that they are outside the cases documented in this "
+        "tool's docs, not that the values lack grounding in other "
+        "literature. Exploratory beta values come from the supplied --beta "
+        "reference point or the explicit --sensitivity-betas list; "
+        "exploratory gamma values come from the explicit --sensitivity-gammas "
+        "list."
+    )
+    if exploratory_betas or exploratory_gammas:
+        note += f" Exploratory betas used: {exploratory_betas}; exploratory gammas used: {exploratory_gammas}."
+    else:
+        note += " No exploratory values were used."
+    return note
 
 
 def main(argv: Sequence[str] | None = None) -> int:
     parser = _build_parser()
     args = parser.parse_args(argv)
+    if (args.sensitivity_betas is not None or args.sensitivity_gammas is not None) and not args.sensitivity:
+        parser.error("--sensitivity-betas and --sensitivity-gammas require --sensitivity")
+    if args.sensitivity:
+        # Do not silently discard a supplied --gamma outside the
+        # documented cases: it must be listed explicitly.
+        try:
+            supplied_gamma = _finite_float("gamma", args.gamma)
+        except ValueError as exc:
+            parser.error(str(exc))
+        try:
+            explicit_gammas = {_finite_float("sensitivity gamma", g) for g in args.sensitivity_gammas or []}
+        except ValueError as exc:
+            parser.error(str(exc))
+        if supplied_gamma not in DOCUMENTED_GAMMAS and supplied_gamma not in explicit_gammas:
+            parser.error(
+                f"--gamma {supplied_gamma} is outside the documented cases "
+                "(gamma in {2.0, 3.0}) for this tool; pass it explicitly "
+                "with --sensitivity-gammas to include it as an exploratory value"
+            )
     try:
         if args.sensitivity:
             results = _sensitivity_grid(
@@ -252,6 +382,8 @@ def main(argv: Sequence[str] | None = None) -> int:
                 r_min=args.r_min_m,
                 r_max_sh=args.r_max_sh_m,
                 d_mins=args.d_min_m,
+                sensitivity_betas=args.sensitivity_betas,
+                sensitivity_gammas=args.sensitivity_gammas,
             )
         else:
             results = [
@@ -284,22 +416,20 @@ def main(argv: Sequence[str] | None = None) -> int:
             "interpretation": "F_bur is a model-derived protected fraction under the stated assumptions of Turyshev (2026) Eqs. (19)-(21). It is not a survival probability nor a probability of establishment.",
             "results": results,
         }
+        if args.sensitivity:
+            payload["sensitivity_note"] = _sensitivity_note(results=results)
+            payload["parameters"]["sensitivity_betas"] = sorted({row["beta"] for row in results})
+            payload["parameters"]["sensitivity_gammas"] = sorted({row["gamma"] for row in results})
         print(json.dumps(payload, ensure_ascii=False, indent=2, allow_nan=False))
     else:
         writer = csv.writer(sys.stdout, lineterminator="\n")
         if args.sensitivity:
-            writer.writerow(("beta", "gamma", "r_min_m", "r_max_sh_m", "d_min_m", "f_bur"))
+            writer.writerow(("beta", "gamma", "r_min_m", "r_max_sh_m", "d_min_m", "f_bur", "case", "interpretation"))
             for result in results:
                 writer.writerow(
-                    _format_float(value)
-                    for value in (
-                        result["beta"],
-                        result["gamma"],
-                        args.r_min_m,
-                        args.r_max_sh_m,
-                        result["d_min_m"],
-                        result["f_bur"],
-                    )
+                    [_format_sensitivity_parameter(result["beta"]), _format_sensitivity_parameter(result["gamma"])]
+                    + [_format_float(value) for value in (args.r_min_m, args.r_max_sh_m, result["d_min_m"], result["f_bur"])]
+                    + [result["case"], "F_bur is not a survival probability nor a probability of establishment"]
                 )
         else:
             writer.writerow(("beta", "gamma", "r_min_m", "r_max_sh_m", "d_min_m", "f_bur"))
