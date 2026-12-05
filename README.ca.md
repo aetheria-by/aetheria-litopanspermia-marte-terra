@@ -1,3 +1,8 @@
+**Idiomes:**
+
+| 🇧🇷<br>**[Português](README.md)** | 🇷🇺<br>**[Русский](README.ru.md)** | 🇬🇧<br>**[English](README.en.md)** | 🇪🇸<br>**[Català](README.ca.md)** |
+|:---:|:---:|:---:|:---:|
+
 > Traducció al català de [README.md](README.md). L'original en portuguès és l'autoritatiu.
 
 # Aetheria — Litopanspèrmia Mart–Terra
