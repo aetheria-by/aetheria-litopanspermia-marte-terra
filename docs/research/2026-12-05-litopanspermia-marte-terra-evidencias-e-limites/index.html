@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="index, follow">
+  <title>Aetheria · Nota de pesquisa</title>
+  <link rel="alternate" hreflang="pt-BR" href="pt/">
+  <link rel="alternate" hreflang="en-GB" href="en/">
+  <link rel="alternate" hreflang="ru" href="ru/">
+  <style>body{max-width:46rem;margin:12vh auto;padding:0 1rem;font:1.1rem/1.6 system-ui,sans-serif;color:#182d35;background:#f4f1e8}a{color:#245b59}</style>
+</head>
+<body>
+  <main>
+    <h1>Aetheria · Nota de pesquisa</h1>
+    <p>Escolha um idioma / Choose a language / Выберите язык:</p>
+    <ul><li><a href="pt/">Português</a></li><li><a href="en/">English (Scotland)</a></li><li><a href="ru/">Русский</a></li></ul>
+  </main>
+  <script>
+    const allowed = new Set(['pt', 'en', 'ru']);
+    const forced = new URLSearchParams(location.search).get('lang');
+    let preferred = forced && allowed.has(forced) ? forced : null;
+    if (!preferred) {
+      const langs = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language || 'pt-BR'];
+      for (const value of langs) {
+        const code = String(value).toLowerCase().split('-')[0];
+        if (code === 'ru') { preferred = 'ru'; break; }
+        if (code === 'en') { preferred = 'en'; break; }
+        if (code === 'pt') { preferred = 'pt'; break; }
+      }
+    }
+    if (!preferred) preferred = 'pt';
+    location.replace(preferred + '/');
+  </script>
+</body>
+</html>
