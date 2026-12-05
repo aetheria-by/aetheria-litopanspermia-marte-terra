@@ -51,16 +51,26 @@ Como contribuição própria da Aetheria, a [nota de 5 de dezembro sobre a trans
 O estudo detalhado de Bright Angel dispõe agora de uma [página pública própria](https://aetheria-by.github.io/aetheria-litopanspermia-marte-terra/origem-da-vida-e-biossinais-em-marte/) e de uma [pasta própria no repositório](docs/origem-da-vida-e-biossinais-em-marte/), distintas da página sobre litopanspermia Marte–Terra.
 A adição reúne medições do rover, análises de 2026, hipóteses concorrentes e seus limites, sem substituir o registro geral já publicado.
 
-## Estrutura do repositório
+## Ferramenta reprodutível: F_bur
 
+Para calcular a fração protegida `F_bur` das equações (19)–(21) de Turyshev v3, há agora um script Python sem dependências, testes automáticos e documentação em quatro idiomas. Não se tome `F_bur` por probabilidade de sobrevivência ou de estabelecimento; `β = 3,5` é sensibilidade, não lei universal de spall. A documentação distingue também os recíprocos: com `γ = 3`, `1/F_bur ≈ 73,42`; com `γ = 2`, `F_bur ≈ 1,595 × 10⁻³` e `1/F_bur ≈ 626,97` para os parâmetros de referência. [Português](docs/tools/f_bur/README.md) · [Русский](docs/tools/f_bur/README.ru.md) · [English (Scotland)](docs/tools/f_bur/README.en-GB.md) · [Català](docs/tools/f_bur/README.ca.md).
+
+## Estrutura do repositório
 ```
 .
-├── README.md          # este arquivo: o que é, o que não afirma, como ler
+├── .github/workflows/
+│   └── f-bur-tests.yml       # testes em push, pull request e execução manual
+├── README.md                 # escopo, limites e ferramentas, com seletor de idiomas
+├── tools/
+│   └── f_bur.py              # cálculo e interface de linha de comando
+├── tests/
+│   └── test_f_bur.py         # testes automáticos
 └── docs/
-    ├── index.html      # página pública sobre litopanspermia Marte–Terra
+    ├── index.html            # página pública sobre litopanspermia Marte–Terra
     ├── research/
     │   ├── 2026-12-04-origem-e-biossinais.md  # síntese geral de pesquisa
     │   └── 2026-12-05-litopanspermia-marte-terra-evidencias-e-limites.md  # nota de pesquisa
+    ├── tools/f_bur/          # documentação em português, russo, inglês escocês e catalão
     └── origem-da-vida-e-biossinais-em-marte/
         ├── index.html
         ├── 2026-12-04-bright-angel.md          # adição datada sobre Bright Angel

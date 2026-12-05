@@ -1,0 +1,24 @@
+name: Python tests
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  f-bur-tests:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Check out repository
+        uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.x"
+      - name: Run unit tests
+        run: python -m unittest discover -s tests -v
+      - name: Check documented benchmark command
+        run: >-
+          python tools/f_bur.py --beta 3.5 --gamma 3 --r-min-m 0.01
+          --r-max-sh-m 1 --d-min-m 0.05 0.10 0.50 1.00
