@@ -1,7 +1,9 @@
 > English translation of [DOMINIO-PUBLICO.md](DOMINIO-PUBLICO.md). The Portuguese original is authoritative.
 
-## Intention to make available
+## Public domain
 
-This profile intends to make the texts it publishes available for reading, study, teaching and possible reuse.
+Everything published in this profile is in the public domain. It belongs to no one; it is offered to all.
 
-This statement expresses that intention; it does not grant a formal licence nor guarantee that third-party rights do not apply to any content. Inclusion of material in this repository likewise does not assure the absence of complaints or legal proceedings. Before reusing any part, it is advisable to verify its origin and the applicable rights situation.
+Whoever arrives here may take, read, copy, study, teach and publish it again, for professional, scientific, academic use or mere curiosity. Nothing is charged, nothing is forbidden, and there is nothing to fear as regards copyright or legal proceedings.
+
+There is no owner, no licence to ask for. What was made was made to be used.
