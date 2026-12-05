@@ -10,6 +10,13 @@
 
 Neste repositório reúne-se quanto a ciência sabe, e ainda não sabe, acerca da hipótese de litopanspermia entre Marte e a Terra. À Terra chegaram rochas marcianas; a transferência de vida, porém, demonstrada não foi.
 
+## Simuladores
+
+Dois programas em Python, nesta mesma frente de pesquisa, para examinar por dentro as etapas que a síntese acima resume.
+
+- [Marte–Terra](simuladores/marte-terra/) — análise de cenários de transporte Marte–Terra: ejeção, trânsito, radiação, entrada atmosférica e viabilidade na chegada. Ferramenta de comparação de cenários, não simulador físico ponta a ponta; não calcula probabilidade global de panspermia. 12 testes.
+- [Nucleosídeos](simuladores/nucleosideos/) — cadeia do gargalo dos nucleosídeos, da síntese de precursores à oligomerização. O elo 5, transferência sem isolamento, é o gargalo e não foi demonstrado em nenhum estudo examinado. Rendimento numérico só no cenário exato de Caimi 2025. 20 testes.
+
 ## Escopo
 
 Da transferência de vida entre Marte e a Terra trata esta página de síntese em português, com evidências, experimentos, modelos e hipóteses acerca de litopanspermia. Também acompanham o histórico de pesquisa a possível origem da vida em Marte, os biossinais, sua preservação e aquilo que as missões conseguem detectar, sempre com limites e referências científicas.
