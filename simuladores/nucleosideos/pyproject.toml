@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "aetheria-nucleoside-scenarios"
+version = "0.1.0"
+description = "Ferramenta aberta e auditável para análise da cadeia do gargalo dos nucleosídeos: precursores simples até oligômero"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+aetheria-nucleoside = "aetheria_nucleoside.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src"}
+
+[tool.setuptools.packages.find]
+where = ["src"]

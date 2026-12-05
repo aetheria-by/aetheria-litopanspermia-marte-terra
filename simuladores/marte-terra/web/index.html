@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <meta name="description" content="Ferramenta aberta para análise auditável de cenários de transporte físico Marte–Terra.">
+  <title>Aetheria | Marte–Terra</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="wordmark" href="#top" aria-label="Aetheria, início"><span>AETHERIA</span><small>OPEN SCIENCE</small></a>
+    <label class="language-control" for="language-select"><span id="language-label">Idioma</span>
+      <select id="language-select" aria-label="Idioma da interface">
+        <option value="pt">Português</option>
+        <option value="ru">Русский</option>
+        <option value="sco">Scots English</option>
+        <option value="ca">Català</option>
+      </select>
+    </label>
+  </header>
+
+  <main id="top">
+    <section class="intro" aria-labelledby="main-title">
+      <p class="eyebrow" id="eyebrow">CADERNO DE MODELOS · VERSÃO DE REVISÃO</p>
+      <h1 id="main-title">Transporte físico<br><em>Marte → Terra</em></h1>
+      <p class="lede" id="lede">Uma análise modular de evidências, parâmetros e limites. Cada etapa permanece rastreável e nenhuma lacuna é preenchida por uma probabilidade presumida.</p>
+      <div class="scope-note" role="note">
+        <span class="scope-mark" aria-hidden="true">!</span>
+        <p id="scope-warning"><strong>Sem probabilidade global.</strong> Chegada física viável não equivale a sobrevivência biológica nem a estabelecimento. O protótipo não calcula essas probabilidades.</p>
+      </div>
+    </section>
+
+    <nav class="tabs" role="tablist" aria-label="Seções do protótipo">
+      <button class="tab is-active" id="tab-overview" role="tab" aria-selected="true" aria-controls="panel-overview" data-panel="overview">Etapas</button>
+      <button class="tab" id="tab-scenarios" role="tab" aria-selected="false" aria-controls="panel-scenarios" data-panel="scenarios">Cenários</button>
+      <button class="tab" id="tab-method" role="tab" aria-selected="false" aria-controls="panel-method" data-panel="method">Método e limites</button>
+    </nav>
+
+    <section class="tab-panel" id="panel-overview" role="tabpanel" aria-labelledby="tab-overview">
+      <div class="section-heading">
+        <div><p class="eyebrow" id="chain-eyebrow">CADEIA FÍSICA</p><h2 id="chain-title">Cinco etapas, sem colapsar as incertezas</h2></div>
+        <p class="section-aside" id="chain-aside">O estado “não estimável” significa que esta versão não possui um modelo quantitativo rastreável para a etapa.</p>
+      </div>
+      <div id="stage-grid" class="stage-grid" aria-live="polite"></div>
+      <section class="biology-boundary" aria-labelledby="biology-title">
+        <div class="boundary-number">FIM DO ESCOPO</div>
+        <div><h3 id="biology-title">Estabelecimento biológico</h3><p id="biology-text">Fora do modelo. Uma chegada física, mesmo que viável, não informa por si só sobrevivência de organismos, reprodução ou estabelecimento ecológico.</p></div>
+        <span class="status-pill" id="biology-status">NÃO ESTIMADO</span>
+      </section>
+      <div class="section-heading source-heading">
+        <div><p class="eyebrow" id="sources-eyebrow">REGISTRO DE EVIDÊNCIAS</p><h2 id="sources-title">Fontes e alcance probatório</h2></div>
+        <p class="section-aside" id="sources-count"></p>
+      </div>
+      <div id="source-list" class="source-list"></div>
+    </section>
+
+    <section class="tab-panel" id="panel-scenarios" role="tabpanel" aria-labelledby="tab-scenarios" hidden>
+      <div class="section-heading">
+        <div><p class="eyebrow" id="scenario-eyebrow">ANÁLISE COMPARATIVA</p><h2 id="scenario-title">Compare pressupostos declarados</h2></div>
+        <p class="section-aside" id="scenario-aside">Os cenários são registros locais de entradas, não previsões. Nenhum valor padrão será inserido.</p>
+      </div>
+      <div class="scenario-layout">
+        <form id="scenario-form" class="scenario-form">
+          <label class="field-label" for="scenario-label" id="scenario-label-caption">Nome do cenário</label>
+          <input id="scenario-label" name="scenario-label" maxlength="80" required placeholder="Ex.: fragmento com blindagem definida">
+          <p class="form-help" id="scenario-form-help">Cada entrada exige unidade e origem. Se for uma escolha hipotética, marque-a como pressuposto e explique-a.</p>
+          <div id="scenario-parameter-fields" class="parameter-fields"></div>
+          <button class="button-primary" type="submit" id="save-scenario">Guardar cenário neste dispositivo</button>
+          <p id="scenario-message" class="form-message" role="status" aria-live="polite"></p>
+        </form>
+        <aside class="scenario-saved">
+          <h3 id="saved-title">Cenários locais</h3>
+          <p id="saved-help">Guardados apenas neste navegador.</p>
+          <div id="scenario-list" class="scenario-list"></div>
+        </aside>
+      </div>
+      <section class="compare-box" aria-labelledby="compare-title">
+        <div class="compare-heading"><div><p class="eyebrow" id="compare-eyebrow">DIFERENÇAS DE ENTRADA</p><h3 id="compare-title">Comparar dois cenários</h3></div></div>
+        <div class="compare-controls">
+          <label><span id="first-scenario-label">Cenário A</span><select id="scenario-a"></select></label>
+          <span class="versus" aria-hidden="true">/</span>
+          <label><span id="second-scenario-label">Cenário B</span><select id="scenario-b"></select></label>
+          <button class="button-secondary" id="compare-button" type="button">Comparar entradas</button>
+        </div>
+        <div id="compare-output" class="compare-output" aria-live="polite"></div>
+        <p class="comparison-limit" id="comparison-limit">A comparação descreve diferenças entre valores e proveniência. Não calcula destino, sobrevivência, chance total ou qual etapa domina a incerteza.</p>
+      </section>
+    </section>
+
+    <section class="tab-panel" id="panel-method" role="tabpanel" aria-labelledby="tab-method" hidden>
+      <div class="section-heading">
+        <div><p class="eyebrow" id="method-eyebrow">CONTRATO CIENTÍFICO</p><h2 id="method-title">O que o protótipo faz e não faz</h2></div>
+      </div>
+      <div class="method-grid">
+        <article><span class="method-index">01</span><h3 id="method-provenance-title">Proveniência antes do cálculo</h3><p id="method-provenance-text">Parâmetros levam unidade, tipo de evidência, intervalo com interpretação declarada e fonte. Pressupostos do usuário são marcados e não se disfarçam de observações.</p></article>
+        <article><span class="method-index">02</span><h3 id="method-nonestimable-title">Lacunas permanecem lacunas</h3><p id="method-nonestimable-text">Sem modelo e entradas adequados, a etapa fica não estimável. Não há preenchimento com zero, valor médio genérico ou distribuição arbitrária.</p></article>
+        <article><span class="method-index">03</span><h3 id="method-sensitivity-title">Sensibilidade com escopo limitado</h3><p id="method-sensitivity-text">O código inclui um método de extremos um-a-um para um adaptador futuro. A ordenação é local e condicionada; interações e extremos internos podem mudar o resultado. Esta interface não executa um modelo de Marte–Terra.</p></article>
+        <article><span class="method-index">04</span><h3 id="method-storage-title">Armazenamento local</h3><p id="method-storage-text">Os rascunhos de cenários permanecem no armazenamento local do navegador. Não são transmitidos e podem ser apagados no próprio navegador.</p></article>
+      </div>
+      <div class="model-status-box"><p class="eyebrow" id="model-status-eyebrow">ESTADO DA VERSÃO</p><p id="model-status-text">Análise de cenários e proveniência. Sem integração quantitativa ponta a ponta. Nenhuma estimativa de estabelecimento biológico.</p></div>
+    </section>
+  </main>
+  <footer><span>AETHERIA</span><p id="footer-text">Protótipo aberto para revisão científica · não publicado · sem integração com Universo Fatorial</p></footer>
+</body>
+</html>

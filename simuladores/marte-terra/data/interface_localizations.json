@@ -1,0 +1,158 @@
+{
+  "schema_version": "1.0",
+  "languages": ["ru", "sco", "ca"],
+  "parameters": {
+    "ejection.escape_velocity_km_s": {
+      "ru": "Используйте только при воспроизведении условий, сопоставимых с Kurosawa et al. (2018). Это не универсальная минимальная скорость вне данной модели.",
+      "sco": "Use this only to reproduce conditions comparable with Kurosawa et al. (2018). It is not a universal minimum speed outside that model.",
+      "ca": "Feu-la servir només per reproduir condicions comparables a les de Kurosawa et al. (2018). No és una velocitat mínima universal independent del model."
+    },
+    "ejection.peak_pressure_vertical_gpa": {
+      "ru": "Диапазон условен для моделирования вертикального удара и петрографического критерия, использованного в статье.",
+      "sco": "This range is conditional on a modelled vertical impact and the petrographic criterion used in the paper.",
+      "ca": "Interval condicionat a una simulació d’impacte vertical i al criteri petrogràfic emprat a l’article."
+    },
+    "ejection.shock_pressure_meteorite_gpa": {
+      "ru": "Вывод по наблюдаемой минералогии и термодинамическим расчётам, а не прямое измерение давления; найденные метеориты не представляют весь выброс.",
+      "sco": "Inferred from observed mineralogy and thermodynamic calculations, not a direct pressure measurement; recovered meteorites are not the full ejecta population.",
+      "ca": "Inferència basada en la mineralogia observada i càlculs termodinàmics, no pas una mesura directa de pressió; els meteorits recuperats no cobreixen tot el material ejectat."
+    },
+    "transit.orbit_crossing_time_myr": {
+      "ru": "Приблизительный срок до орбиты, пересекающей орбиту Земли, в модели Gladman (1997), а не время до падения на поверхность.",
+      "sco": "Approximate time to an Earth-crossing orbit in Gladman’s (1997) model, not time to landing on the surface.",
+      "ca": "Escala aproximada fins a una òrbita que creua la de la Terra en el model de Gladman (1997), no pas fins a l’aterratge."
+    },
+    "transit.ejection_age_myr": {
+      "ru": "Диапазон сводных возрастов найденных метеоритов, а не универсальное распределение времени перелёта.",
+      "sco": "A range of compiled ages from recovered meteorites, not a universal flight-time distribution.",
+      "ca": "Interval d’edats compilades en meteorits recuperats, no una distribució universal del temps de vol."
+    },
+    "transit.short_tail_years": {
+      "ru": "Не превращайте крайне редкий смоделированный случай в вероятность панспермии или популяционный квантиль.",
+      "sco": "Do not turn this rare model case into a panspermia probability or a population quantile.",
+      "ca": "No convertiu aquest cas simulat raríssim en una probabilitat de panspèrmia ni en un quantil poblacional."
+    },
+    "radiation.meteorite_areal_density_g_cm2": {
+      "ru": "Источники этой версии не подтверждают репрезентативный диапазон экранирования метеоритов. Укажите явное допущение; не переносите на него геометрию MSL.",
+      "sco": "This build’s sources do not support a representative shielding range for meteorites. State an explicit assumption; do not transfer MSL geometry to a rock.",
+      "ca": "Les fonts d’aquesta versió no sustenten un interval representatiu de blindatge dels meteorits. Declareu el supòsit explícitament, sense extrapolar la geometria de l’MSL."
+    },
+    "radiation.exposure_duration_years": {
+      "ru": "Исследования дают условные временные масштабы и выбранные возраста, а не универсальное распределение. Для фрагмента укажите допущение, а не наблюдаемое значение.",
+      "sco": "The studies give conditional timescales and selected ages, not a universal distribution. For the fragment, state an assumption, not an observed value.",
+      "ca": "Els estudis ofereixen escales condicionals i edats seleccionades, no una distribució universal. Per al fragment, declareu un supòsit, no un valor observat."
+    },
+    "radiation.msl_reference_dose_sv": {
+      "ru": "Ориентир для космического аппарата MSL; его нельзя переносить на внутреннюю часть метеорита.",
+      "sco": "A reference for the MSL spacecraft, not transferable to the inside of a meteorite.",
+      "ca": "Referència de la nau MSL, no transferible a l’interior d’un meteorit."
+    },
+    "radiation.msl_areal_depth_g_cm2": {
+      "ru": "Геометрия космического аппарата MSL, а не диапазон толщины метеорита.",
+      "sco": "The MSL spacecraft’s geometry, not a meteorite-thickness range.",
+      "ca": "Geometria de la nau MSL, no pas un interval de gruix de meteorit."
+    },
+    "entry.large_meteoroid_model_speed_km_s": {
+      "ru": "Воспроизводит случаи модели крупных метеороидов; это не репрезентативный диапазон скоростей марсианских метеоритов.",
+      "sco": "Reproduces large-meteoroid model cases; it is not a representative speed range for Martian meteorites.",
+      "ca": "Reprodueix casos del model de meteoroides grans; no és un interval representatiu de velocitats dels meteorits marcians."
+    },
+    "entry.meteorite_entry_speed_km_s": {
+      "ru": "В этой версии не получен репрезентативный диапазон естественных скоростей входа. Если используете параметр, укажите его как допущение.",
+      "sco": "This build has no representative range for natural entry speeds. If you use it, state it as an assumption.",
+      "ca": "Aquesta versió no disposa d’un interval representatiu de velocitats d’entrada naturals. Si el feu servir, declareu-lo com a supòsit."
+    },
+    "entry.stone6_chert_thickness_mm": {
+      "ru": "Размер экспериментального аналога, который удалось восстановить, а не репрезентативный размер метеорита.",
+      "sco": "The dimension of a recovered experimental analogue, not a representative meteorite size.",
+      "ca": "Dimensió d’un anàleg experimental recuperat, no pas una mida representativa de meteorit."
+    },
+    "arrival.foton_basalt_thickness_cm": {
+      "ru": "Условие конкретного эксперимента, а не общая естественная толщина или геометрия.",
+      "sco": "A condition of this specific experiment, not a general natural thickness or geometry.",
+      "ca": "Condició experimental específica, no pas un gruix o una geometria natural general."
+    },
+    "arrival.foton_entry_speed_km_s": {
+      "ru": "Условие эксперимента, а не репрезентативная скорость входа на маршруте Марс—Земля.",
+      "sco": "An experimental condition, not a representative entry speed for the Mars–Earth route.",
+      "ca": "Condició experimental, no pas una velocitat d’entrada representativa del trajecte Mart–Terra."
+    },
+    "arrival.foton_growth_wells": {
+      "ru": "Не трактуйте 4 из 24 как естественную вероятность выживания, панспермии или закрепления жизни.",
+      "sco": "Do not read 4 of 24 as a natural chance of survival, panspermia or establishment.",
+      "ca": "No interpreteu 4 de 24 com una probabilitat natural de supervivència, panspèrmia o establiment."
+    }
+  },
+  "sources": {
+    "S01": {
+      "ru": {"kind": "Рецензируемая статья; гидрокодовые модели iSALE и SPH", "supported_claim": "Для вертикальных ударов в смоделированных условиях связывает скорость выброса с пиковым давлением. Сообщает, что 0,1–1 мас.% массы снаряда покидает Марс при скорости материала выше 5 км/с и давлении 30–50 ГПа.", "caveat": "Условный результат моделирования. В расчёте вблизи удара авторы не учитывают прочность материала и гравитацию; это не универсальный выход и не частота событий."},
+      "sco": {"kind": "Peer-reviewed paper; iSALE and SPH hydrocode models", "supported_claim": "For vertical impacts under the modelled conditions, links ejection speed with peak pressure. It reports 0.1–1 wt% of the projectile mass as escaping ejecta, conditional on material above 5 km/s and 30–50 GPa.", "caveat": "A conditional simulation result. The authors leave material strength and gravity out of the near-impact calculation; this is neither a universal yield nor an occurrence rate."},
+      "ca": {"kind": "Article revisat per parells; models hidrodinàmics iSALE i SPH", "supported_claim": "Per als impactes verticals en les condicions simulades, relaciona la velocitat d’ejecció amb la pressió màxima. Informa que un 0,1–1 % en massa del projectil s’escapa, condicionat a material per damunt de 5 km/s i 30–50 GPa.", "caveat": "Resultat de simulació condicionat. El càlcul proper a l’impacte no inclou la resistència del material ni la gravetat; no és un rendiment universal ni una freqüència d’esdeveniments."}
+    },
+    "S02": {
+      "ru": {"kind": "Рецензируемая статья; трёхмерное гидродинамическое моделирование", "supported_claim": "Объём твёрдого выброса, способного покинуть Марс, зависит от угла, скорости и летучих веществ. В модели умеренно косые удары под 30–45° дают больше твёрдого вещества на высокой скорости. В одном сценарии с конечным кратером менее 3 км фрагменты 10 см эффективно тормозятся, а 30–50% более крупных могли бы покинуть Марс.", "caveat": "Это моделируемые сценарии, а не распределение углов ударов или общая вероятность выхода."},
+      "sco": {"kind": "Peer-reviewed paper; three-dimensional hydrodynamic modelling", "supported_claim": "The amount of solid ejecta able to escape depends on impact angle, speed and volatiles. In the model, moderately oblique impacts at 30–45° produce more high-speed solid ejecta. In one final-crater-under-3-km case, 10 cm fragments are slowed efficiently, while 30–50% of larger fragments might escape.", "caveat": "These are modelled cases, not a distribution of impact angles or an overall escape probability."},
+      "ca": {"kind": "Article revisat per parells; modelització hidrodinàmica tridimensional", "supported_claim": "La quantitat de material sòlid ejectat que pot escapar depèn de l’angle, la velocitat i els volàtils. En el model, els impactes moderadament oblics de 30–45° produeixen més material sòlid d’alta velocitat. En un cas amb cràter final inferior a 3 km, els fragments de 10 cm es frenen eficaçment i un 30–50 % dels més grans podrien escapar.", "caveat": "Són escenaris modelats, no una distribució dels angles d’impacte ni una probabilitat general d’escapament."}
+    },
+    "S03": {
+      "ru": {"kind": "Рецензируемая статья; минералогическая барометрия и термодинамические расчёты", "supported_claim": "Делает вывод, что ударные давления 5–55 ГПа совместимы с выбросом марсианских метеоритов, используя количественную минералогическую барометрию и термодинамические расчёты.", "caveat": "Вывод основан на найденных метеоритах, а не на распределении давлений для всех ударов."},
+      "sco": {"kind": "Peer-reviewed paper; mineral barometry and thermodynamic calculation", "supported_claim": "Concludes that shock pressures of 5–55 GPa are compatible with Martian meteorite ejection, combining quantitative mineral barometry and thermodynamic calculations.", "caveat": "An inference based on recovered meteorites, not a pressure distribution for all impacts."},
+      "ca": {"kind": "Article revisat per parells; barometria mineralògica i càlcul termodinàmic", "supported_claim": "Conclou que pressions de xoc de 5–55 GPa són compatibles amb l’ejecció de meteorits marcians, a partir de barometria mineralògica quantitativa i càlculs termodinàmics.", "caveat": "És una inferència basada en meteorits recuperats, no una distribució de pressions per a tots els impactes."}
+    },
+    "S04": {
+      "ru": {"kind": "Рецензируемая статья; аналитическая модель скалывания", "supported_claim": "Предлагает скалывание как механизм выброса относительно малоударенных поверхностных фрагментов и связывает размер фрагмента со свойствами мишени.", "caveat": "В самой статье отмечено, что аналитическая теория ненадёжна при скоростях в несколько км/с; сама по себе она не предсказывает выход с Марса."},
+      "sco": {"kind": "Peer-reviewed paper; analytical spallation model", "supported_claim": "Proposes spallation as a way to eject relatively lightly shocked surface fragments and links fragment size with target properties.", "caveat": "The paper itself notes that the analytical theory is not rigorous at speeds of several km/s; on its own, it does not predict escape from Mars."},
+      "ca": {"kind": "Article revisat per parells; model analític d’esvoranc", "supported_claim": "Proposa l’esvoranc com a mecanisme per ejectar fragments superficials relativament poc xocats i relaciona la mida del fragment amb les propietats del blanc.", "caveat": "El mateix article adverteix que la teoria analítica no és rigorosa a velocitats de diversos km/s; per si sola no prediu l’escapament de Mart."}
+    },
+    "S05": {
+      "ru": {"kind": "Рецензируемая статья; орбитальная симуляция", "supported_claim": "Интегрирует более 2000 частиц, запущенных чуть выше скорости убегания. Несколько процентов смоделированных частиц достигают Земли, обычно за несколько миллионов лет; модель показывает почти постоянную доставку в первые 10⁷ лет, а перелёты короче года крайне редки.", "caveat": "Результаты условны для модели и не являются универсальным распределением или вероятностью. В аннотации нет полных данных для восстановления квантилей."},
+      "sco": {"kind": "Peer-reviewed paper; orbital simulation", "supported_claim": "Integrates more than 2,000 particles launched just above escape speed. A few per cent of the simulated particles reach Earth, usually in several million years; the model reports near-constant delivery in the first 10⁷ years and very rare transits under a year.", "caveat": "These results are conditional on the model, not a universal distribution or probability. The abstract lacks full data to reconstruct quantiles."},
+      "ca": {"kind": "Article revisat per parells; simulació orbital", "supported_claim": "Integra més de 2.000 partícules llançades just per damunt de la velocitat d’escapament. Uns quants per cent de les partícules simulades arriben a la Terra, normalment al cap de diversos milions d’anys; el model indica un flux gairebé constant durant els primers 10⁷ anys i trànsits inferiors a un any molt rars.", "caveat": "Resultats condicionats al model, no una distribució o probabilitat universal. El resum no dona totes les dades per reconstruir quantils."}
+    },
+    "S06": {
+      "ru": {"kind": "Рецензируемая статья; орбитальная симуляция", "supported_claim": "Сообщает, что выбросу требуется примерно 1 млн лет, чтобы попасть на орбиты, пересекающие орбиту Земли, а динамическое удаление происходит в масштабе порядка 10 млн лет; результаты сравниваются с возрастами космического облучения метеоритов.", "caveat": "Пересечение орбиты не означает немедленного столкновения с поверхностью. Времена условны для модели и не включают дозу в организме."},
+      "sco": {"kind": "Peer-reviewed paper; orbital simulation", "supported_claim": "Reports about 1 Myr for ejecta to reach Earth-crossing orbits and dynamical removal on a timescale of about 10 Myr; compares the results with meteorite cosmic-ray exposure ages.", "caveat": "An Earth-crossing orbit does not mean an immediate surface impact. The times are model-dependent and say nothing about dose in an organism."},
+      "ca": {"kind": "Article revisat per parells; simulació orbital", "supported_claim": "Indica aproximadament 1 Ma perquè el material ejectat arribi a òrbites que creuen la de la Terra i una eliminació dinàmica en una escala d’uns 10 Ma; compara els resultats amb les edats d’exposició còsmica dels meteorits.", "caveat": "Creuar l’òrbita no equival a impactar immediatament la superfície. Els temps depenen del model i no inclouen la dosi en un organisme."}
+    },
+    "S07": {
+      "ru": {"kind": "Рецензируемый обзор; сводка лабораторных данных о метеоритах", "supported_claim": "Сводит возраста выброса шерготтитов примерно от 0,7 до 20 млн лет, включая возраст ALH84001 15,0 ± 0,8 млн лет. Обсуждает космическое облучение, пребывание на Земле, доэкспозицию и вторичную фрагментацию.", "caveat": "Возраст экспозиции или выброса не равен автоматически чистому времени перелёта; найденные образцы отобраны."},
+      "sco": {"kind": "Peer-reviewed review; synthesis of laboratory meteorite data", "supported_claim": "Compiles ejection ages of shergottites at about 0.7–20 Ma, including 15.0 ± 0.8 Ma for ALH84001. It discusses cosmic-ray exposure, terrestrial residence, pre-exposure and secondary fragmentation.", "caveat": "An exposure or ejection age is not automatically pure transit time; recovered samples are selected."},
+      "ca": {"kind": "Revisió revisada per parells; síntesi de dades de laboratori de meteorits", "supported_claim": "Recopila edats d’ejecció de shergottites d’aproximadament 0,7–20 Ma, incloent-hi 15,0 ± 0,8 Ma per a ALH84001. Tracta l’exposició còsmica, la residència terrestre, la preexposició i la fragmentació secundària.", "caveat": "Una edat d’exposició o d’ejecció no és automàticament el temps pur de trànsit; les mostres recuperades són seleccionades."}
+    },
+    "S08": {
+      "ru": {"kind": "Рецензируемая первичная статья; измерения RAD во время перелёта", "supported_claim": "Измерила радиационную среду во время 253-дневного перелёта MSL и сообщила накопленную эквивалентную дозу 0,66 ± 0,12 Зв для обсуждаемого кратчайшего сценария туда и обратно при сопоставимом экранировании и силовой установке.", "caveat": "Данные относятся к космическому аппарату на маршруте Земля—Марс, а не к метеориту или организму внутри породы."},
+      "sco": {"kind": "Peer-reviewed primary paper; RAD cruise measurements", "supported_claim": "Measured the radiation environment during MSL’s 253-day cruise and reported a cumulative equivalent dose of 0.66 ± 0.12 Sv for the shortest round-trip case discussed, with comparable shielding and propulsion.", "caveat": "These measurements are inside a spacecraft on an Earth–Mars mission, not inside a meteorite or an organism in rock."},
+      "ca": {"kind": "Article primari revisat per parells; mesures RAD durant el creuer", "supported_claim": "Va mesurar l’entorn de radiació durant els 253 dies de creuer de l’MSL i va informar d’una dosi equivalent acumulada de 0,66 ± 0,12 Sv per al cas de viatge d’anada i tornada més curt que discuteix, amb blindatge i propulsió comparables.", "caveat": "Les dades són de l’interior d’una nau en una missió Terra–Mart, no d’un meteorit ni d’un organisme dins la roca."}
+    },
+    "S09": {
+      "ru": {"kind": "Рецензируемая статья; измерения и эмпирическое моделирование", "supported_claim": "Анализирует изменение эквивалентной мощности дозы в зависимости от солнечной модуляции и описывает неоднородное по направлениям экранирование аппарата MSL.", "caveat": "Мощность дозы, спектры и поверхностная плотность относятся к MSL; их нельзя напрямую переносить на породу, поглощённую дозу или биологическое выживание."},
+      "sco": {"kind": "Peer-reviewed paper; measurements and empirical modelling", "supported_claim": "Analyses changes in equivalent dose rate with solar modulation and describes the MSL spacecraft’s non-uniform shielding by direction.", "caveat": "Dose rates, spectra and areal depths are for MSL; do not transfer them directly to rock, absorbed dose or biological survival."},
+      "ca": {"kind": "Article revisat per parells; mesures i modelització empírica", "supported_claim": "Analitza la variació de la taxa de dosi equivalent segons la modulació solar i descriu un blindatge de l’MSL no uniforme segons la direcció.", "caveat": "Les taxes, els espectres i les densitats areals corresponen a l’MSL; no s’han de transferir directament a una roca, a la dosi absorbida o a la supervivència biològica."}
+    },
+    "S10": {
+      "ru": {"kind": "Глава научного обзора; библиографическая запись NASA ADS", "supported_claim": "Определяет возраст космогенного облучения как интегральную экспозицию и описывает облучение до выброса, что требует осторожной интерпретации космогенных записей.", "caveat": "Не задаёт дозу для организма внутри конкретного метеорита."},
+      "sco": {"kind": "Scientific review chapter; NASA ADS bibliographic record", "supported_claim": "Defines a cosmic-ray exposure age as integrated exposure and describes pre-ejection irradiation, supporting cautious reading of cosmogenic records.", "caveat": "It does not specify a dose for an organism inside a particular meteorite."},
+      "ca": {"kind": "Capítol de revisió científica; registre bibliogràfic de NASA ADS", "supported_claim": "Defineix l’edat d’exposició als raigs còsmics com una exposició integrada i descriu la irradiació anterior a l’ejecció, cosa que sosté una interpretació prudent dels registres cosmogènics.", "caveat": "No determina la dosi d’un organisme dins d’un meteorit concret."}
+    },
+    "S11": {
+      "ru": {"kind": "Рецензируемая статья; эксперимент повторного входа и тепловая модель", "supported_claim": "Сообщает о восстановленном кремне толщиной 9–10 мм с корой плавления около 0,8 мм и сохранением микрофоссилий или органических структур в неплавившемся материале. Проверенный живой биофильм не выжил; оценка защиты около 5 см относится к модели этого эксперимента.", "caveat": "Эксперимент проводился в орбитальной капсуле с земным аналогом и не воспроизводит полный естественный путь марсианского метеорита."},
+      "sco": {"kind": "Peer-reviewed paper; re-entry experiment and thermal model", "supported_claim": "Reports recovered 9–10 mm chert with an about 0.8 mm fusion crust and microfossils or organic structures preserved in unmelted material. The live biofilm tested did not survive; the estimate of about 5 cm shielding is specific to the experiment’s model.", "caveat": "An orbital-capsule test with an Earth analogue, not a full natural Martian-meteorite trajectory."},
+      "ca": {"kind": "Article revisat per parells; experiment de reentrada i model tèrmic", "supported_claim": "Informa de sílex recuperat de 9–10 mm amb una crosta de fusió d’uns 0,8 mm i de microfòssils o estructures orgàniques preservats en material no fos. El biofilm viu provat no va sobreviure; l’estimació d’uns 5 cm de protecció és específica del model experimental.", "caveat": "Experiment en una càpsula orbital amb un anàleg terrestre, no una trajectòria natural completa d’un meteorit marcià."}
+    },
+    "S12": {
+      "ru": {"kind": "Рецензируемая статья; эксперимент повторного входа", "supported_claim": "Описывает восстановление доломита и фрагментов аналога реголита после орбитального полёта и повторного входа, с абляцией и тепловыми изменениями.", "caveat": "Эксперимент не воспроизводит полностью скорости, размеры или траектории естественных метеороидов и не даёт общей доли выживания."},
+      "sco": {"kind": "Peer-reviewed paper; re-entry experiment", "supported_claim": "Describes recovered dolomite and regolith-analogue fragments after orbital flight and re-entry, with ablation and thermal alteration.", "caveat": "The test does not fully reproduce natural meteoroid speeds, sizes or trajectories, and gives no general survival rate."},
+      "ca": {"kind": "Article revisat per parells; experiment de reentrada", "supported_claim": "Descriu la recuperació de dolomita i fragments d’un anàleg de regolita després d’un vol orbital i la reentrada, amb ablació i canvis tèrmics.", "caveat": "L’experiment no reprodueix completament les velocitats, les dimensions o les trajectòries dels meteoroides naturals, ni proporciona una taxa general de supervivència."}
+    },
+    "S13": {
+      "ru": {"kind": "Техническая работа по CFD-моделированию; репозиторий NASA NTRS", "supported_claim": "Моделирует крупные метеороиды в случаях со скоростью 14–20 км/с и показывает связь радиационного нагрева с абляцией.", "caveat": "Это модельные случаи, а не распределение скоростей Марс—Земля и не вероятность достижения поверхности."},
+      "sco": {"kind": "Technical CFD modelling paper; NASA NTRS repository", "supported_claim": "Models large meteoroids in 14–20 km/s cases and shows radiative heating coupled with ablation.", "caveat": "These are model cases, not a Mars–Earth speed distribution or probability of reaching the ground."},
+      "ca": {"kind": "Article tècnic de modelització CFD; repositori NASA NTRS", "supported_claim": "Modelitza meteoroides grans en casos de 14–20 km/s i mostra l’acoblament entre l’escalfament radiatiu i l’ablació.", "caveat": "Són casos de model, no una distribució de velocitats Mart–Terra ni una probabilitat d’arribada a la superfície."}
+    },
+    "S14": {
+      "ru": {"kind": "Рецензируемая статья; эксперимент повторного входа", "supported_claim": "Сообщает о росте в 4 из 24 лунок после опыта со спорообразующей бактерией в базальте толщиной 1,4 см при входе со скоростью 7,6 км/с.", "caveat": "Внутренняя температура не измерялась; условия отличаются от естественных метеоритов, а результат 4 из 24 не является вероятностью естественного выживания или закрепления."},
+      "sco": {"kind": "Peer-reviewed paper; re-entry experiment", "supported_claim": "Reports growth in 4 of 24 wells after a test with a spore-forming bacterium in 1.4 cm basalt, entering at 7.6 km/s.", "caveat": "Internal temperature was not measured; conditions differ from natural meteorites, and 4 of 24 is not a probability of natural survival or establishment."},
+      "ca": {"kind": "Article revisat per parells; experiment de reentrada", "supported_claim": "Informa de creixement en 4 de 24 pous després d’un assaig amb un bacteri esporulat dins de basalt d’1,4 cm, amb una entrada a 7,6 km/s.", "caveat": "No es va mesurar la temperatura interna; les condicions difereixen de les dels meteorits naturals i 4 de 24 no és una probabilitat de supervivència natural o establiment."}
+    }
+  }
+}

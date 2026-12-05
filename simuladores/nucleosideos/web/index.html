@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Ferramenta aberta para análise auditável da cadeia do gargalo dos nucleosídeos.">
+  <title>Aetheria | Gargalo dos Nucleosídeos</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <span class="wordmark">AETHERIA <small>OPEN SCIENCE</small></span>
+  </header>
+  <main>
+    <section class="intro">
+      <p class="eyebrow">CADERNO DE MODELOS · VERSÃO DE REVISÃO</p>
+      <h1>Cadeia do gargalo<br><em>dos nucleosídeos</em></h1>
+      <p class="lede">Sete elos, de precursores simples ao oligómero. Um rendimento
+      numérico só aparece quando todas as condições coincidem com um protocolo
+      realmente executado. Fora disso, nenhum rendimento pode ser afirmado.</p>
+      <div class="scope-note" role="note">
+        <p><strong>Sem probabilidade total.</strong> Um elo medido isoladamente
+        não prova a cadeia, e a cadeia não prova a origem da vida.</p>
+      </div>
+    </section>
+
+    <section aria-labelledby="chain-title">
+      <h2 id="chain-title">Os sete elos</h2>
+      <ol class="chain-list">
+        <li><strong>Elo 1 — Síntese (Powner).</strong> 2′,3′-cCMP/cUMP; 1: 32% (A) / 46% (B); 33: ~42% após UV. Só pirimidinas.</li>
+        <li><strong>Elo 2 — Purinas.</strong> Não estimável. Powner não faz A nem G.</li>
+        <li><strong>Elo 3 — Purificação e concentração até 50 mM.</strong> Não estimável. A rota como executada não entrega 50 mM (~8 mM).</li>
+        <li><strong>Elo 4 — Mudança de ambiente.</strong> Não estimável. pH 6,5–7 para pH 10–11: incompatível num só pote, não testada em sequência.</li>
+        <li><strong>Elo 5 — Transferência sem isolamento (GARGALO).</strong> Não estimável. Nenhum estudo encontrado.</li>
+        <li><strong>Elo 6 — Oligomerização (Caimi).</strong> Quantitativo apenas na porta exata.</li>
+        <li><strong>Elo 7 — Ligação.</strong> Parcial. Serrão 2024 liga oligos &gt;P pré-formados (máx. 38%).</li>
+      </ol>
+    </section>
+
+    <section aria-labelledby="sim-title">
+      <h2 id="sim-title">Avaliador — elo 6</h2>
+      <form id="sim-form" class="sim-form">
+        <label>Origem do monómero
+          <select id="origin">
+            <option value="commercial">Comercial (BioLog, como Caimi)</option>
+            <option value="powner_purified">Powner, purificado</option>
+            <option value="powner_crude">Powner, produto bruto</option>
+          </select>
+        </label>
+        <label>pH inicial
+          <input id="ph" type="number" step="0.5" min="2" max="12" value="10">
+        </label>
+        <label>Concentração inicial (mM)
+          <input id="concentration" type="number" step="1" min="1" max="1000" value="50">
+        </label>
+        <label>Ciclos húmido-seco
+          <input id="cycles" type="number" step="1" min="0" max="30" value="10">
+        </label>
+        <label>Meio
+          <select id="medium">
+            <option value="water_koh">Água desionizada + KOH</option>
+            <option value="phosphate_1M">Tampão fosfato 1 M</option>
+            <option value="phosphate_urea_formamide">Fosfato 1 M + ureia/formamida</option>
+            <option value="phoenix_salts">Sais tipo Phoenix (perclorato)</option>
+            <option value="other">Outro / não especificado</option>
+          </select>
+        </label>
+      </form>
+      <div id="verdict" class="verdict" aria-live="polite"></div>
+      <div id="details" class="details" aria-live="polite"></div>
+    </section>
+
+    <section aria-labelledby="limits-title">
+      <h2 id="limits-title">Limites</h2>
+      <ul>
+        <li>A SI de Caimi 2025 não foi lida na íntegra.</li>
+        <li>A dose de UV de Powner 2009 permanece sem verificação.</li>
+        <li>"Nenhum estudo encontrado" para o elo 5 é um resultado de busca, não prova de inexistência.</li>
+        <li>Nenhum protocolo foi testado sob qualquer condição marciana citada.</li>
+      </ul>
+    </section>
+  </main>
+  <footer><span>AETHERIA</span><p>Protótipo aberto para revisão científica · não publicado · sem integração com Universo Fatorial</p></footer>
+</body>
+</html>
