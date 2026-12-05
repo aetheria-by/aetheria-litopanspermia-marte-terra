@@ -226,26 +226,47 @@ def _build_parser() -> argparse.ArgumentParser:
         help="one or more minimum protected depths, metres",
     )
     parser.add_argument("--format", choices=("csv", "json"), default="csv", help="output format")
+    parser.add_argument("--sensitivity", action="store_true", help=("Run a small sensitivity grid around the supplied beta and gamma (beta ±0.5, gamma in {2.0, 3.0, 3.5}) and report F_bur for each combination. Does not replace the single-point calculation when omitted."))
     return parser
+
+
+def _sensitivity_grid(*, beta, gamma, r_min, r_max_sh, d_mins) -> list[dict]:
+    betas = sorted({round(beta - 0.5, 6), round(beta, 6), round(beta + 0.5, 6)})
+    gammas = sorted({2.0, 3.0, 3.5, round(gamma, 6)})
+    rows = []
+    for b in betas:
+        for g in gammas:
+            for d in d_mins:
+                rows.append({"beta": b, "gamma": g, "d_min_m": d, "f_bur": calculate_f_bur(beta=b, gamma=g, r_min=r_min, r_max_sh=r_max_sh, d_min=d)})
+    return rows
 
 
 def main(argv: Sequence[str] | None = None) -> int:
     parser = _build_parser()
     args = parser.parse_args(argv)
     try:
-        results = [
-            {
-                "d_min_m": depth,
-                "f_bur": calculate_f_bur(
-                    beta=args.beta,
-                    gamma=args.gamma,
-                    r_min=args.r_min_m,
-                    r_max_sh=args.r_max_sh_m,
-                    d_min=depth,
-                ),
-            }
-            for depth in args.d_min_m
-        ]
+        if args.sensitivity:
+            results = _sensitivity_grid(
+                beta=args.beta,
+                gamma=args.gamma,
+                r_min=args.r_min_m,
+                r_max_sh=args.r_max_sh_m,
+                d_mins=args.d_min_m,
+            )
+        else:
+            results = [
+                {
+                    "d_min_m": depth,
+                    "f_bur": calculate_f_bur(
+                        beta=args.beta,
+                        gamma=args.gamma,
+                        r_min=args.r_min_m,
+                        r_max_sh=args.r_max_sh_m,
+                        d_min=depth,
+                    ),
+                }
+                for depth in args.d_min_m
+            ]
     except (ArithmeticError, ValueError) as exc:
         parser.error(str(exc))
 
@@ -258,25 +279,42 @@ def main(argv: Sequence[str] | None = None) -> int:
                 "gamma": args.gamma,
                 "r_min_m": args.r_min_m,
                 "r_max_sh_m": args.r_max_sh_m,
+                "sensitivity": args.sensitivity,
             },
+            "interpretation": "F_bur is a model-derived protected fraction under the stated assumptions of Turyshev (2026) Eqs. (19)-(21). It is not a survival probability nor a probability of establishment.",
             "results": results,
         }
         print(json.dumps(payload, ensure_ascii=False, indent=2, allow_nan=False))
     else:
         writer = csv.writer(sys.stdout, lineterminator="\n")
-        writer.writerow(("beta", "gamma", "r_min_m", "r_max_sh_m", "d_min_m", "f_bur"))
-        for result in results:
-            writer.writerow(
-                _format_float(value)
-                for value in (
-                    args.beta,
-                    args.gamma,
-                    args.r_min_m,
-                    args.r_max_sh_m,
-                    result["d_min_m"],
-                    result["f_bur"],
+        if args.sensitivity:
+            writer.writerow(("beta", "gamma", "r_min_m", "r_max_sh_m", "d_min_m", "f_bur"))
+            for result in results:
+                writer.writerow(
+                    _format_float(value)
+                    for value in (
+                        result["beta"],
+                        result["gamma"],
+                        args.r_min_m,
+                        args.r_max_sh_m,
+                        result["d_min_m"],
+                        result["f_bur"],
+                    )
                 )
-            )
+        else:
+            writer.writerow(("beta", "gamma", "r_min_m", "r_max_sh_m", "d_min_m", "f_bur"))
+            for result in results:
+                writer.writerow(
+                    _format_float(value)
+                    for value in (
+                        args.beta,
+                        args.gamma,
+                        args.r_min_m,
+                        args.r_max_sh_m,
+                        result["d_min_m"],
+                        result["f_bur"],
+                    )
+                )
     return 0
 
 
