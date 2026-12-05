@@ -1,3 +1,8 @@
+**Idiomas:**
+
+| 🇧🇷<br>**[Português](README.md)** | 🇷🇺<br>**[Русский](README.ru.md)** | 🇬🇧<br>**[English](README.en.md)** | 🇪🇸<br>**[Català](README.ca.md)** |
+|:---:|:---:|:---:|:---:|
+
 # Aetheria — Litopanspermia Marte–Terra
 
 **Página pública:** https://aetheria-by.github.io/aetheria-litopanspermia-marte-terra/
