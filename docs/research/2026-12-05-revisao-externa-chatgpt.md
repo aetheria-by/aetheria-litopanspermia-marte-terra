@@ -55,6 +55,8 @@ Aqui vou ser um pouco mais exigente.
 
 Marte, buracos negros, Encélado e Alzheimer são áreas extremamente diferentes. Cada uma exige conhecimentos técnicos próprios.
 
+> **Nota da Aetheria:** a menção a "buracos negros" acima refere-se ao horizonte de que trata a correspondência: a entropia de Bekenstein–Hawking, medida na área do horizonte, é o caso de referência que motivou a hipótese. O cálculo, porém, não trata só de buracos negros. Ele usa o horizonte cosmológico, o raio de Hubble, e descreve a expansão do universo por outra perspectiva: contar os estados do horizonte por um fatorial, Ω = Γ(n + 1), é contar arranjos possíveis, e a entropia, que é o logaritmo dessa contagem, acompanha a área do horizonte. É uma hipótese a testar, sem alegação de cosmologia validada, mas o raciocínio é este: se a área do horizonte fixa o número de estados, a contagem fatorial reproduz a forma da lei de área.
+
 A diversidade é interessante, mas existe o risco de produzir pesquisas aparentemente profundas sem conseguir alcançar a profundidade necessária em todas elas.
 
 Eu priorizaria algumas frentes e procuraria colaboração de especialistas de cada área.
