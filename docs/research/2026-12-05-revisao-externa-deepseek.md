@@ -1,14 +1,16 @@
 # Revisão externa — 5 de dezembro de 2026
 
-Revisão externa por DeepSeek, feita a pedido do autor a partir do perfil público https://github.com/aetheria-by. O texto abaixo reproduz a resposta entregue por DeepSeek; as sugestões estão registadas, não implementadas. O português é o original autoritativo. A conversa compartilhada está em https://chat.deepseek.com/share/8l2rllgi6pdhfud0q1 e traz o aviso de que é gerada por IA, apenas para referência. A página não exibe data.
+Revisão externa por DeepSeek, feita a pedido do autor a partir do perfil público https://github.com/aetheria-by. O português é o original autoritativo. A conversa compartilhada está em https://chat.deepseek.com/share/8l2rllgi6pdhfud0q1 e traz o aviso de que é gerada por IA, apenas para referência. A página não exibe data.
 
-## Pergunta do autor
+**O que este arquivo contém, exatamente:** apenas a segunda resposta do DeepSeek, reproduzida na íntegra abaixo. Nada neste arquivo é uma citação da primeira resposta. A primeira resposta foi apagada pelo autor e não foi preservada; por isso, não é citada nem reproduzida aqui, nem de memória.
+
+## Pergunta do autor (segunda consulta)
 
 https://github.com/aetheria-by
 
 Qual a sua opinião sobre essa iniciativa?
 
-## Resposta do DeepSeek
+## Resposta do DeepSeek (segunda consulta, reproduzida na íntegra)
 
 A iniciativa aetheria-by no GitHub é um projeto de pesquisa científica independente e de domínio público, que se apresenta com uma identidade poética e ambiciosa. Pelo que se pode observar na página da organização, trata-se de um esforço individual ou de um grupo muito pequeno, focado em explorar temas interdisciplinares complexos, com uma postura radicalmente aberta.
 
@@ -43,8 +45,10 @@ A aetheria-by é uma iniciativa que merece ser vista com respeito e curiosidade,
 
 No entanto, ela deve ser entendida pelo que é: um caderno de anotações público de exploração científica, e não um centro de pesquisa com resultados validados. É um convite para ler, questionar e, quem sabe, contribuir, mas não para tomar suas hipóteses como conhecimento estabelecido. Para quem se interessa por ciência de fronteira e pelo processo aberto de investigação, é uma fonte instigante de ideias e um exemplo de curiosidade radical.
 
-## Convergência com a primeira consulta
+## O que NÃO está neste arquivo: a primeira consulta (apagada)
 
-Antes desta, o autor fez a mesma pergunta ao DeepSeek e apagou a mensagem com a resposta. A primeira resposta não é reproduzida aqui, porque não foi preservada e não se recria mensagem apagada de memória. O que fica registado, como relato do autor e não como citação do DeepSeek, é que, na primeira vez, o DeepSeek disse o mesmo que o Grok: repetiu os elogios da revisão do Grok, incluindo que a iniciativa é rara, de muito bom gosto e louvável.
+Antes desta, o autor fez a mesma pergunta ao DeepSeek e apagou a mensagem com a resposta. Essa primeira resposta **não** é reproduzida, citada ou parafraseada como texto do DeepSeek em lugar nenhum deste arquivo.
 
-A revisão do Grok está em `docs/research/2026-12-05-revisao-externa-grok.md`. As duas revisões convergem no essencial: ciência aberta de verdade, domínio público, honestidade sobre as limitações e a distinção entre o que foi observado e o que não foi demonstrado. Nesta segunda resposta, o DeepSeek não repetiu a expressão "bom gosto"; os elogios acima são os que ele de facto escreveu desta vez.
+O único registo sobre ela, aqui, é um relato do autor — e é relato do autor, não citação: segundo o autor, na primeira vez o DeepSeek disse o mesmo que o Grok, repetindo os elogios da revisão do Grok, incluindo que a iniciativa é rara, de muito bom gosto e louvável. A revisão do Grok está em `docs/research/2026-12-05-revisao-externa-grok.md`.
+
+Nesta segunda resposta, reproduzida acima, o DeepSeek **não** usou a expressão "bom gosto". Os elogios que ele de facto escreveu desta vez são os da secção anterior, e só esses.
