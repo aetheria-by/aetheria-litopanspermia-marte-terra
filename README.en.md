@@ -11,6 +11,12 @@
 
 This repository brings together what science knows, and does not yet know, about the hypothesis of lithopanspermia between Mars and Earth. Martian rocks have reached Earth; the transfer of life, however, has not been demonstrated.
 
+## Main contents
+
+| Material | Editable source | PDF |
+|---|---|---|
+| Independent analysis Mars–Earth | [2026-12-05-litopanspermia-marte-terra](docs/research/analises-independentes/2026-12-05-litopanspermia-marte-terra.en.md) | [PDF](docs/research/analises-independentes/2026-12-05-litopanspermia-marte-terra.en.pdf) |
+
 ## Simulators
 
 Two Python programmes from this same research initiative, to examine in detail the stages summarised above.

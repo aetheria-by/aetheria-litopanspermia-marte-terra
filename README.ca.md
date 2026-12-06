@@ -12,6 +12,12 @@
 
 Aquest repositori aplega el que la ciència sap, i encara no sap, sobre la hipòtesi de litopanspèrmia entre Mart i la Terra. Han arribat a la Terra roques marcianes; en canvi, la transferència de vida no s’ha demostrat.
 
+## Contingut principal
+
+| Material | Font editable | PDF |
+|---|---|---|
+| Anàlisi independent Mart–Terra | [2026-12-05-litopanspermia-marte-terra](docs/research/analises-independentes/2026-12-05-litopanspermia-marte-terra.ca.md) | [PDF](docs/research/analises-independentes/2026-12-05-litopanspermia-marte-terra.ca.pdf) |
+
 ## Simuladors
 
 Dos programes en Python, dins d’aquesta mateixa línia de recerca, per examinar amb detall les etapes que resumeix la síntesi anterior.

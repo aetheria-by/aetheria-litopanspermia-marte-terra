@@ -10,6 +10,12 @@
 
 Neste repositório reúne-se quanto a ciência sabe, e ainda não sabe, acerca da hipótese de litopanspermia entre Marte e a Terra. À Terra chegaram rochas marcianas; a transferência de vida, porém, demonstrada não foi.
 
+## Conteúdo principal
+
+| Material | Fonte editável | PDF |
+|---|---|---|
+| Análise independente Marte–Terra | [2026-12-05-litopanspermia-marte-terra](docs/research/analises-independentes/2026-12-05-litopanspermia-marte-terra.md) | [PDF](docs/research/analises-independentes/2026-12-05-litopanspermia-marte-terra.pdf) |
+
 ## Simuladores
 
 Dois programas em Python, nesta mesma frente de pesquisa, para examinar por dentro as etapas que a síntese acima resume.
