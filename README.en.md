@@ -1,8 +1,8 @@
 <!-- Portuguese is the authoritative original. This file is an English translation. -->
 **Languages:**
 
-| 🇧🇷<br>**[Português](README.md)** | 🇷🇺<br>**[Русский](README.ru.md)** | 🇬🇧<br>**[English](README.en.md)** | 🇪🇸<br>**[Català](README.ca.md)** |
-|:---:|:---:|:---:|:---:|
+| 🇧🇷<br>**[Português](README.md)** | 🇮🇹<br>**[Italiano](README.it.md)** | 🇷🇺<br>**[Русский](README.ru.md)** | 🇬🇧<br>**[English](README.en.md)** | 🇪🇸<br>**[Català](README.ca.md)** |
+|:---:|:---:|:---:|:---:|:---:|
 
 # Aetheria — Mars–Earth Lithopanspermia
 
@@ -67,7 +67,7 @@ The addition brings together rover measurements, 2026 analyses, competing hypoth
 
 ## Reproducible tool: F_bur
 
-To calculate the protected fraction `F_bur` from equations (19)–(21) of Turyshev v3, there is now a dependency-free Python script, automated tests and documentation in four languages. Do not take `F_bur` as a probability of survival or establishment; `β = 3,5` is a sensitivity, not a universal law of spall. The documentation also distinguishes the reciprocals: with `γ = 3`, `1/F_bur ≈ 73,42`; with `γ = 2`, `F_bur ≈ 1,595 × 10⁻³` and `1/F_bur ≈ 626,97` for the reference parameters. [Português](docs/tools/f_bur/README.md) · [Русский](docs/tools/f_bur/README.ru.md) · [English (Scotland)](docs/tools/f_bur/README.en-GB.md) · [Català](docs/tools/f_bur/README.ca.md).
+To calculate the protected fraction `F_bur` from equations (19)–(21) of Turyshev v3, there is now a dependency-free Python script, automated tests and documentation in five languages. Do not take `F_bur` as a probability of survival or establishment; `β = 3,5` is a sensitivity, not a universal law of spall. The documentation also distinguishes the reciprocals: with `γ = 3`, `1/F_bur ≈ 73,42`; with `γ = 2`, `F_bur ≈ 1,595 × 10⁻³` and `1/F_bur ≈ 626,97` for the reference parameters. [Português](docs/tools/f_bur/README.md) · [Italiano](docs/tools/f_bur/README.it.md) · [Русский](docs/tools/f_bur/README.ru.md) · [English (Scotland)](docs/tools/f_bur/README.en-GB.md) · [Català](docs/tools/f_bur/README.ca.md).
 
 ## Repository structure
 ```

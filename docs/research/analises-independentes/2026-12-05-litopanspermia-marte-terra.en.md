@@ -1,9 +1,9 @@
 Portuguese is the authoritative original.
 
-| 🇧🇷 Português | 🇷🇺 Русский | 🇬🇧 English | 🇪🇸 Català |
-|---|---|---|---|
-| [Português](2026-12-05-litopanspermia-marte-terra.md) | [Русский](2026-12-05-litopanspermia-marte-terra.ru.md) | [English](2026-12-05-litopanspermia-marte-terra.en.md) | [Català](2026-12-05-litopanspermia-marte-terra.ca.md) |
+**Languages:**
 
+| 🇧🇷<br>**[Português](2026-12-05-litopanspermia-marte-terra.md)** | 🇮🇹<br>**[Italiano](2026-12-05-litopanspermia-marte-terra.it.md)** | 🇷🇺<br>**[Русский](2026-12-05-litopanspermia-marte-terra.ru.md)** | 🇬🇧<br>**[English](2026-12-05-litopanspermia-marte-terra.en.md)** | 🇪🇸<br>**[Català](2026-12-05-litopanspermia-marte-terra.ca.md)** |
+|:---:|:---:|:---:|:---:|:---:|
 # Mars–Earth: what lithopanspermia demonstrates — and what it does not yet demonstrate
 
 ## Independent scientific analysis

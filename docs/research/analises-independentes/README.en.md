@@ -1,6 +1,9 @@
 Portuguese is the authoritative original.
 
-| [🇧🇷 Português](README.md) | [🇷🇺 Русский](README.ru.md) | [🇬🇧 English](README.en.md) | [🇪🇸 Català](README.ca.md) |
+**Languages:**
+
+| 🇧🇷<br>**[Português](README.md)** | 🇮🇹<br>**[Italiano](README.it.md)** | 🇷🇺<br>**[Русский](README.ru.md)** | 🇬🇧<br>**[English](README.en.md)** | 🇪🇸<br>**[Català](README.ca.md)** |
+|:---:|:---:|:---:|:---:|:---:|
 
 # Independent analyses
 

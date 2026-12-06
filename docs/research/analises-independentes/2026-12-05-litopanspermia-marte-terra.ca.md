@@ -1,9 +1,9 @@
 > **Nota:** l'original en portuguès és l'autoritat. Aquesta és una traducció al català.
 >
-> | 🇧🇷 Português | 🇷🇺 Русский | 🇬🇧 English | 🇪🇸 Català |
-> |---|---|---|---|
-> | [Portuguès](2026-12-05-litopanspermia-marte-terra.md) | Русский | English | Català |
+**Idiomes:**
 
+| 🇧🇷<br>**[Português](2026-12-05-litopanspermia-marte-terra.md)** | 🇮🇹<br>**[Italiano](2026-12-05-litopanspermia-marte-terra.it.md)** | 🇷🇺<br>**[Русский](2026-12-05-litopanspermia-marte-terra.ru.md)** | 🇬🇧<br>**[English](2026-12-05-litopanspermia-marte-terra.en.md)** | 🇪🇸<br>**[Català](2026-12-05-litopanspermia-marte-terra.ca.md)** |
+|:---:|:---:|:---:|:---:|:---:|
 # Mart–Terra: el que la litopanspèrmia demostra — i el que encara no demostra
 
 ## Anàlisi científica independent

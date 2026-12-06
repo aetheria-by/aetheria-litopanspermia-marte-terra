@@ -1,9 +1,9 @@
 > **Примечание:** авторитетным оригиналом является версия на португальском языке.
 
-| 🇧🇷 Português | 🇷🇺 Русский | 🇬🇧 English | 🇪🇸 Català |
-|---|---|---|---|
-| [Português](2026-12-05-litopanspermia-marte-terra.md) | [Русский](2026-12-05-litopanspermia-marte-terra.ru.md) | [English](2026-12-05-litopanspermia-marte-terra.en.md) | [Català](2026-12-05-litopanspermia-marte-terra.ca.md) |
+**Языки:**
 
+| 🇧🇷<br>**[Português](2026-12-05-litopanspermia-marte-terra.md)** | 🇮🇹<br>**[Italiano](2026-12-05-litopanspermia-marte-terra.it.md)** | 🇷🇺<br>**[Русский](2026-12-05-litopanspermia-marte-terra.ru.md)** | 🇬🇧<br>**[English](2026-12-05-litopanspermia-marte-terra.en.md)** | 🇪🇸<br>**[Català](2026-12-05-litopanspermia-marte-terra.ca.md)** |
+|:---:|:---:|:---:|:---:|:---:|
 # Марс–Земля: что литопанспермия доказывает — и что пока не доказывает
 
 ## Независимый научный анализ

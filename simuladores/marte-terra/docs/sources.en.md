@@ -1,8 +1,8 @@
 <!-- Portuguese is the authoritative original. This file is an English translation. -->
 **Languages:**
 
-| 🇧🇷<br>**[Português](sources.md)** | 🇷🇺<br>**[Русский](sources.ru.md)** | 🇬🇧<br>**[English](sources.en.md)** | 🇪🇸<br>**[Català](sources.ca.md)** |
-|:---:|:---:|:---:|:---:|
+| 🇧🇷<br>**[Português](sources.md)** | 🇮🇹<br>**[Italiano](sources.it.md)** | 🇷🇺<br>**[Русский](sources.ru.md)** | 🇬🇧<br>**[English](sources.en.md)** | 🇪🇸<br>**[Català](sources.ca.md)** |
+|:---:|:---:|:---:|:---:|:---:|
 
 # Scientific sources and interpretative choices
 

@@ -1,8 +1,8 @@
 <!-- Portuguese is the authoritative original. This file is an English translation. -->
 **Languages:**
 
-| 🇧🇷<br>**[Português](architecture.md)** | 🇷🇺<br>**[Русский](architecture.ru.md)** | 🇬🇧<br>**[English](architecture.en.md)** | 🇪🇸<br>**[Català](architecture.ca.md)** |
-|:---:|:---:|:---:|:---:|
+| 🇧🇷<br>**[Português](architecture.md)** | 🇮🇹<br>**[Italiano](architecture.it.md)** | 🇷🇺<br>**[Русский](architecture.ru.md)** | 🇬🇧<br>**[English](architecture.en.md)** | 🇪🇸<br>**[Català](architecture.ca.md)** |
+|:---:|:---:|:---:|:---:|:---:|
 
 # Scientific architecture of the prototype
 

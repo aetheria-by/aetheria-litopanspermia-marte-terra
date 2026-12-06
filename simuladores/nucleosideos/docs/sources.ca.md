@@ -1,6 +1,9 @@
 > La versió portuguesa és l’original autoritatiu d’aquest document.
 
-**Idiomes:** [🇧🇷 Português](sources.md) · [🇷🇺 Русский](sources.ru.md) · [🇬🇧 English](sources.en.md) · [🇪🇸 Català](sources.ca.md)
+**Idiomes:**
+
+| 🇧🇷<br>**[Português](sources.md)** | 🇮🇹<br>**[Italiano](sources.it.md)** | 🇷🇺<br>**[Русский](sources.ru.md)** | 🇬🇧<br>**[English](sources.en.md)** | 🇪🇸<br>**[Català](sources.ca.md)** |
+|:---:|:---:|:---:|:---:|:---:|
 
 # Fonts científiques i decisions d’interpretació
 

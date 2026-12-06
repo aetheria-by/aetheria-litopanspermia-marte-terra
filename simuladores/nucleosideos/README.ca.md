@@ -1,6 +1,9 @@
 > La versió portuguesa és l’original autoritatiu d’aquest document.
 
-**Idiomes:** [🇧🇷 Português](README.md) · [🇷🇺 Русский](README.ru.md) · [🇬🇧 English](README.en.md) · [🇪🇸 Català](README.ca.md)
+**Idiomes:**
+
+| 🇧🇷<br>**[Português](README.md)** | 🇮🇹<br>**[Italiano](README.it.md)** | 🇷🇺<br>**[Русский](README.ru.md)** | 🇬🇧<br>**[English](README.en.md)** | 🇪🇸<br>**[Català](README.ca.md)** |
+|:---:|:---:|:---:|:---:|:---:|
 
 # Aetheria | Coll d’ampolla dels nucleòsids: anàlisi de la cadena
 

@@ -1,7 +1,7 @@
 **Idiomas:**
 
-| 🇧🇷<br>**[Português](README.md)** | 🇷🇺<br>**[Русский](README.ru.md)** | 🇬🇧<br>**[English](README.en.md)** | 🇪🇸<br>**[Català](README.ca.md)** |
-|:---:|:---:|:---:|:---:|
+| 🇧🇷<br>**[Português](README.md)** | 🇮🇹<br>**[Italiano](README.it.md)** | 🇷🇺<br>**[Русский](README.ru.md)** | 🇬🇧<br>**[English](README.en.md)** | 🇪🇸<br>**[Català](README.ca.md)** |
+|:---:|:---:|:---:|:---:|:---:|
 
 # Aetheria — Litopanspermia Marte–Terra
 
@@ -66,7 +66,7 @@ A adição reúne medições do rover, análises de 2026, hipóteses concorrente
 
 ## Ferramenta reprodutível: F_bur
 
-Para calcular a fração protegida `F_bur` das equações (19)–(21) de Turyshev v3, há agora um script Python sem dependências, testes automáticos e documentação em quatro idiomas. Não se tome `F_bur` por probabilidade de sobrevivência ou de estabelecimento; `β = 3,5` é sensibilidade, não lei universal de spall. A documentação distingue também os recíprocos: com `γ = 3`, `1/F_bur ≈ 73,42`; com `γ = 2`, `F_bur ≈ 1,595 × 10⁻³` e `1/F_bur ≈ 626,97` para os parâmetros de referência. [Português](docs/tools/f_bur/README.md) · [Русский](docs/tools/f_bur/README.ru.md) · [English (Scotland)](docs/tools/f_bur/README.en-GB.md) · [Català](docs/tools/f_bur/README.ca.md).
+Para calcular a fração protegida `F_bur` das equações (19)–(21) de Turyshev v3, há agora um script Python sem dependências, testes automáticos e documentação em cinco idiomas. Não se tome `F_bur` por probabilidade de sobrevivência ou de estabelecimento; `β = 3,5` é sensibilidade, não lei universal de spall. A documentação distingue também os recíprocos: com `γ = 3`, `1/F_bur ≈ 73,42`; com `γ = 2`, `F_bur ≈ 1,595 × 10⁻³` e `1/F_bur ≈ 626,97` para os parâmetros de referência. [Português](docs/tools/f_bur/README.md) · [Italiano](docs/tools/f_bur/README.it.md) · [Русский](docs/tools/f_bur/README.ru.md) · [English (Scotland)](docs/tools/f_bur/README.en-GB.md) · [Català](docs/tools/f_bur/README.ca.md).
 
 ## Estrutura do repositório
 ```

@@ -1,3 +1,8 @@
+**Idiomas:**
+
+| 🇧🇷<br>**[Português](README.md)** | 🇮🇹<br>**[Italiano](README.it.md)** | 🇷🇺<br>**[Русский](README.ru.md)** | 🇬🇧<br>**[English](README.en.md)** | 🇪🇸<br>**[Català](README.ca.md)** |
+|:---:|:---:|:---:|:---:|:---:|
+
 # Aetheria | Marte–Terra: análise de cenários
 
 Protótipo independente para organizar evidências, comparar pressupostos explícitos e auditar o que pode ou não ser estimado no transporte de material entre Marte e a Terra. Esta pasta não pertence ao Universo Fatorial e não altera outros projetos.

@@ -2,8 +2,8 @@
 
 **Idiomes:**
 
-| 🇧🇷<br>**[Português](README.md)** | 🇷🇺<br>**[Русский](README.ru.md)** | 🇬🇧<br>**[English](README.en.md)** | 🇪🇸<br>**[Català](README.ca.md)** |
-|:---:|:---:|:---:|:---:|
+| 🇧🇷<br>**[Português](README.md)** | 🇮🇹<br>**[Italiano](README.it.md)** | 🇷🇺<br>**[Русский](README.ru.md)** | 🇬🇧<br>**[English](README.en.md)** | 🇪🇸<br>**[Català](README.ca.md)** |
+|:---:|:---:|:---:|:---:|:---:|
 
 # Aetheria — Litopanspèrmia Mart–Terra
 
@@ -68,7 +68,7 @@ L’addició aplega mesures del rover, anàlisis de 2026, hipòtesis concurrents
 
 ## Eina reproduïble: F_bur
 
-Per calcular la fracció protegida `F_bur` de les equacions (19)–(21) de Turyshev v3, ara hi ha un script Python sense dependències, proves automàtiques i documentació en quatre idiomes. No s’ha d’interpretar `F_bur` com una probabilitat de supervivència o d’establiment; `β = 3,5` és una anàlisi de sensibilitat, no una llei universal de spall. La documentació també distingeix els recíprocs: amb `γ = 3`, `1/F_bur ≈ 73,42`; amb `γ = 2`, `F_bur ≈ 1,595 × 10⁻³` i `1/F_bur ≈ 626,97` per als paràmetres de referència. [Português](docs/tools/f_bur/README.md) · [Русский](docs/tools/f_bur/README.ru.md) · [English (Scotland)](docs/tools/f_bur/README.en-GB.md) · [Català](docs/tools/f_bur/README.ca.md).
+Per calcular la fracció protegida `F_bur` de les equacions (19)–(21) de Turyshev v3, ara hi ha un script Python sense dependències, proves automàtiques i documentació en cinc idiomes. No s’ha d’interpretar `F_bur` com una probabilitat de supervivència o d’establiment; `β = 3,5` és una anàlisi de sensibilitat, no una llei universal de spall. La documentació també distingeix els recíprocs: amb `γ = 3`, `1/F_bur ≈ 73,42`; amb `γ = 2`, `F_bur ≈ 1,595 × 10⁻³` i `1/F_bur ≈ 626,97` per als paràmetres de referència. [Português](docs/tools/f_bur/README.md) · [Italiano](docs/tools/f_bur/README.it.md) · [Русский](docs/tools/f_bur/README.ru.md) · [English (Scotland)](docs/tools/f_bur/README.en-GB.md) · [Català](docs/tools/f_bur/README.ca.md).
 
 ## Estructura del repositori
 ```

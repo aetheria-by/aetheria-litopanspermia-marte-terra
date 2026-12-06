@@ -1,6 +1,9 @@
 > La versió portuguesa és l’original autoritatiu d’aquest document.
 
-**Idiomes:** [🇧🇷 Português](architecture.md) · [🇷🇺 Русский](architecture.ru.md) · [🇬🇧 English](architecture.en.md) · [🇪🇸 Català](architecture.ca.md)
+**Idiomes:**
+
+| 🇧🇷<br>**[Português](architecture.md)** | 🇮🇹<br>**[Italiano](architecture.it.md)** | 🇷🇺<br>**[Русский](architecture.ru.md)** | 🇬🇧<br>**[English](architecture.en.md)** | 🇪🇸<br>**[Català](architecture.ca.md)** |
+|:---:|:---:|:---:|:---:|:---:|
 
 # Arquitectura científica del prototip
 

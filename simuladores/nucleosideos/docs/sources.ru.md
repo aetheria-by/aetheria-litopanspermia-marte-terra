@@ -2,8 +2,8 @@
 
 **Языки:**
 
-| 🇧🇷<br>**[Português](sources.md)** | 🇷🇺<br>**[Русский](sources.ru.md)** | 🇬🇧<br>**[English](sources.en.md)** | 🇪🇸<br>**[Català](sources.ca.md)** |
-|:---:|:---:|:---:|:---:|
+| 🇧🇷<br>**[Português](sources.md)** | 🇮🇹<br>**[Italiano](sources.it.md)** | 🇷🇺<br>**[Русский](sources.ru.md)** | 🇬🇧<br>**[English](sources.en.md)** | 🇪🇸<br>**[Català](sources.ca.md)** |
+|:---:|:---:|:---:|:---:|:---:|
 
 # Научные источники и интерпретационные решения
 

@@ -1,6 +1,9 @@
 # F_bur, fração protegida do material biologicamente carregado
 
-**Idiomas:** [Português](README.md) · [Русский](README.ru.md) · [English (Scotland)](README.en-GB.md) · [Català](README.ca.md)
+**Idiomas:**
+
+| 🇧🇷<br>**[Português](README.md)** | 🇮🇹<br>**[Italiano](README.it.md)** | 🇷🇺<br>**[Русский](README.ru.md)** | 🇬🇧<br>**[English (Scotland)](README.en-GB.md)** | 🇪🇸<br>**[Català](README.ca.md)** |
+|:---:|:---:|:---:|:---:|:---:|
 
 Aqui se oferece uma ferramenta reprodutível para calcular a fração de carga biológica que, sob o modelo geométrico de Turyshev, permanece aquém da camada sacrificada de uma rocha ejetada. O cálculo segue as equações (19)–(21) da versão 3 do preprint, sem dependências externas.
 

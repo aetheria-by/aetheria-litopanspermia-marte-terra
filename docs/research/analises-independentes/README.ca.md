@@ -1,8 +1,9 @@
 > **Nota:** l'original en portuguès és l'autoritat. Aquesta és una traducció al català.
->
-> | 🇧🇷 Português | 🇷🇺 Русский | 🇬🇧 English | 🇪🇸 Català |
-> |---|---|---|---|
-> | [Portuguès](README.md) | Русский | English | Català |
+
+**Idiomes:**
+
+| 🇧🇷<br>**[Português](README.md)** | 🇮🇹<br>**[Italiano](README.it.md)** | 🇷🇺<br>**[Русский](README.ru.md)** | 🇬🇧<br>**[English](README.en.md)** | 🇪🇸<br>**[Català](README.ca.md)** |
+|:---:|:---:|:---:|:---:|:---:|
 
 # Anàlisis independents
 
