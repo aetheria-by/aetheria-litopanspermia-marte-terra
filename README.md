@@ -76,7 +76,11 @@ Para calcular a fração protegida `F_bur` das equações (19)–(21) de Turyshe
     ├── index.html            # página pública sobre litopanspermia Marte–Terra
     ├── research/
     │   ├── 2026-12-04-origem-e-biossinais.md  # síntese geral de pesquisa
-    │   └── 2026-12-05-litopanspermia-marte-terra-evidencias-e-limites.md  # nota de pesquisa
+    │   ├── 2026-12-05-litopanspermia-marte-terra-evidencias-e-limites.md  # nota de pesquisa
+    │   ├── 2026-12-05-revisao-externa-grok.md  # revisão externa por Grok
+    │   ├── 2026-12-05-revisao-externa-deepseek.md  # revisão externa por DeepSeek
+    │   ├── 2026-12-05-revisao-externa-chatgpt.md  # revisão externa por ChatGPT
+    │   └── analises-independentes/  # análises independentes
     ├── tools/f_bur/          # documentação em português, russo, inglês escocês e catalão
     └── origem-da-vida-e-biossinais-em-marte/
         ├── index.html
