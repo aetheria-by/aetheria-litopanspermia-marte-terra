@@ -2,15 +2,15 @@
 
 Revisão externa por DeepSeek, feita a pedido do autor a partir do perfil público https://github.com/aetheria-by. O português é o original autoritativo. A conversa compartilhada está em https://chat.deepseek.com/share/8l2rllgi6pdhfud0q1 e traz o aviso de que é gerada por IA, apenas para referência. A página não exibe data.
 
-**O que este arquivo contém, exatamente:** apenas a segunda resposta do DeepSeek, reproduzida na íntegra abaixo. Nada neste arquivo é uma citação da primeira resposta. A primeira resposta foi apagada pelo autor e não foi preservada; por isso, não é citada nem reproduzida aqui, nem de memória.
+Abaixo, somente o conteúdo dessa conversa compartilhada: a pergunta do autor e a resposta do DeepSeek, reproduzida na íntegra.
 
-## Pergunta do autor (segunda consulta)
+## Pergunta do autor
 
 https://github.com/aetheria-by
 
 Qual a sua opinião sobre essa iniciativa?
 
-## Resposta do DeepSeek (segunda consulta, reproduzida na íntegra)
+## Resposta do DeepSeek
 
 A iniciativa aetheria-by no GitHub é um projeto de pesquisa científica independente e de domínio público, que se apresenta com uma identidade poética e ambiciosa. Pelo que se pode observar na página da organização, trata-se de um esforço individual ou de um grupo muito pequeno, focado em explorar temas interdisciplinares complexos, com uma postura radicalmente aberta.
 
@@ -44,11 +44,3 @@ Por outro lado, é importante ter expectativas realistas:
 A aetheria-by é uma iniciativa que merece ser vista com respeito e curiosidade, mas também com cautela. O compromisso com o domínio público e a transparência sobre as limitações são admiráveis e alinhados com os melhores ideais da ciência aberta.
 
 No entanto, ela deve ser entendida pelo que é: um caderno de anotações público de exploração científica, e não um centro de pesquisa com resultados validados. É um convite para ler, questionar e, quem sabe, contribuir, mas não para tomar suas hipóteses como conhecimento estabelecido. Para quem se interessa por ciência de fronteira e pelo processo aberto de investigação, é uma fonte instigante de ideias e um exemplo de curiosidade radical.
-
-## O que NÃO está neste arquivo: a primeira consulta (apagada)
-
-Antes desta, o autor fez a mesma pergunta ao DeepSeek e apagou a mensagem com a resposta. Essa primeira resposta **não** é reproduzida, citada ou parafraseada como texto do DeepSeek em lugar nenhum deste arquivo.
-
-O único registo sobre ela, aqui, é um relato do autor — e é relato do autor, não citação: segundo o autor, na primeira vez o DeepSeek disse o mesmo que o Grok, repetindo os elogios da revisão do Grok, incluindo que a iniciativa é rara, de muito bom gosto e louvável. A revisão do Grok está em `docs/research/2026-12-05-revisao-externa-grok.md`.
-
-Nesta segunda resposta, reproduzida acima, o DeepSeek **não** usou a expressão "bom gosto". Os elogios que ele de facto escreveu desta vez são os da secção anterior, e só esses.
