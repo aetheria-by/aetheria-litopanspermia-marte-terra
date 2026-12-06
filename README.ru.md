@@ -79,9 +79,6 @@
     ├── research/
     │   ├── 2026-12-04-origem-e-biossinais.md  # общий обзор исследований
     │   ├── 2026-12-05-litopanspermia-marte-terra-evidencias-e-limites.md  # исследовательская записка
-    │   ├── 2026-12-05-revisao-externa-grok.md  # внешний обзор от Grok
-    │   ├── 2026-12-05-revisao-externa-deepseek.md  # внешний обзор от DeepSeek
-    │   ├── 2026-12-05-revisao-externa-chatgpt.md  # внешний обзор от ChatGPT
     │   └── analises-independentes/  # независимые анализы
     ├── tools/f_bur/          # документация на португальском, русском, шотландском английском и каталанском
     └── origem-da-vida-e-biossinais-em-marte/

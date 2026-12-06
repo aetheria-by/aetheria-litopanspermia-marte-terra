@@ -78,9 +78,6 @@ To calculate the protected fraction `F_bur` from equations (19)–(21) of Turysh
     ├── research/
     │   ├── 2026-12-04-origem-e-biossinais.md  # general research synthesis
     │   ├── 2026-12-05-litopanspermia-marte-terra-evidencias-e-limites.md  # research note
-    │   ├── 2026-12-05-revisao-externa-grok.md  # external review by Grok
-    │   ├── 2026-12-05-revisao-externa-deepseek.md  # external review by DeepSeek
-    │   ├── 2026-12-05-revisao-externa-chatgpt.md  # external review by ChatGPT
     │   └── analises-independentes/  # independent analyses
     ├── tools/f_bur/          # documentation in Portuguese, Russian, Scottish English and Catalan
     └── origem-da-vida-e-biossinais-em-marte/

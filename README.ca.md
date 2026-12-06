@@ -79,9 +79,6 @@ Per calcular la fracció protegida `F_bur` de les equacions (19)–(21) de Turys
     ├── research/
     │   ├── 2026-12-04-origem-e-biossinais.md  # síntesi general de recerca
     │   ├── 2026-12-05-litopanspermia-marte-terra-evidencias-e-limites.md  # nota de recerca
-    │   ├── 2026-12-05-revisao-externa-grok.md  # revisió externa de Grok
-    │   ├── 2026-12-05-revisao-externa-deepseek.md  # revisió externa de DeepSeek
-    │   ├── 2026-12-05-revisao-externa-chatgpt.md  # revisió externa de ChatGPT
     │   └── analises-independentes/  # anàlisis independents
     ├── tools/f_bur/          # documentació en portuguès, rus, anglès escocès i català
     └── origem-da-vida-e-biossinais-em-marte/
