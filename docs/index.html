@@ -11,6 +11,8 @@
   <meta property="og:title" content="Litopanspermia Marte–Terra: o que a ciência sabe | Aetheria">
   <meta property="og:description" content="Rochas marcianas chegaram à Terra. A transferência de vida, porém, ainda não foi demonstrada.">
   <title>Litopanspermia Marte–Terra: o que a ciência sabe | Aetheria</title>
+  <link rel="alternate" hreflang="pt-BR" href="index.html">
+  <link rel="alternate" hreflang="sco" href="index.sco.html">
   <style>
     :root {
       color-scheme: light;
@@ -138,6 +140,10 @@
       .footer-inner { flex-direction: column; }
     }
     @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+
+    .langnav { display: flex; align-items: center; gap: 12px; flex-wrap: wrap; font-size: .85rem; }
+    .langnav a { display: inline-flex; align-items: center; gap: 6px; text-decoration: none; }
+    .langnav a[aria-current="page"] { font-weight: 700; text-decoration: underline; text-underline-offset: 3px; }
   </style>
   <script type="application/ld+json">
   {
@@ -165,6 +171,7 @@
         <a href="research/2026-12-05-litopanspermia-marte-terra-evidencias-e-limites/">Nova nota · PT / EN / RU</a>
         <a href="#referencias">Referências</a>
       </nav>
+      <nav class="langnav" aria-label="Idiomas"><a href="index.html" aria-current="page">Português</a><a href="index.sco.html"><svg viewBox="0 0 60 36" aria-hidden="true" width="18" height="11" style="border-radius:2px;vertical-align:-1px"><rect width="60" height="36" fill="#0065BF"/><path d="M0 0 L60 36 M60 0 L0 36" stroke="#fff" stroke-width="7"/></svg>Scots</a></nav>
     </div>
   </header>
   <main id="conteudo">
