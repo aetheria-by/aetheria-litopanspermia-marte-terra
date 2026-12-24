@@ -2,8 +2,8 @@
 >
 **Idiomes:**
 
-| 🇧🇷<br>**[Português](2026-12-05-litopanspermia-marte-terra.md)** | 🇮🇹<br>**[Italiano](2026-12-05-litopanspermia-marte-terra.it.md)** | 🇷🇺<br>**[Русский](2026-12-05-litopanspermia-marte-terra.ru.md)** | 🇬🇧<br>**[English](2026-12-05-litopanspermia-marte-terra.en.md)** | 🇪🇸<br>**[Català](2026-12-05-litopanspermia-marte-terra.ca.md)** |
-|:---:|:---:|:---:|:---:|:---:|
+| 🇧🇷<br>**[Português](2026-12-05-litopanspermia-marte-terra.md)** | 🇮🇹<br>**[Italiano](2026-12-05-litopanspermia-marte-terra.it.md)** | 🇷🇺<br>**[Русский](2026-12-05-litopanspermia-marte-terra.ru.md)** | <a href="2026-12-05-litopanspermia-marte-terra.sco.md"><img alt="🏴󠁧󠁢󠁳󠁣󠁴󠁿 Scots" src="https://img.shields.io/badge/Scots-0065BF?style=for-the-badge&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2MCAzNiI%2BPHJlY3Qgd2lkdGg9IjYwIiBoZWlnaHQ9IjM2IiBmaWxsPSIjMDA2NUJGIi8%2BPHBhdGggZD0iTTAgMCBMNjAgMzYgTTYwIDAgTDAgMzYiIHN0cm9rZT0iI2ZmZiIgc3Ryb2tlLXdpZHRoPSI3Ii8%2BPC9zdmc%2B"></a> | 🇬🇧<br>**[English](2026-12-05-litopanspermia-marte-terra.en.md)** | 🇪🇸<br>**[Català](2026-12-05-litopanspermia-marte-terra.ca.md)** |
+|:---:|:---:|:---:|:---:|:---:|:---:|
 # Mart–Terra: el que la litopanspèrmia demostra — i el que encara no demostra
 
 ## Anàlisi científica independent
